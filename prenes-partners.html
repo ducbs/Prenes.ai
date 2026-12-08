@@ -711,6 +711,9 @@ form.qf{background:#000;border:1px solid #1a2148;border-radius:14px;padding:40px
 .region{padding:30px;transform:none}.region .eyebrow{color:var(--cyan)}.region h3{font-size:22px;margin:10px 0 8px}.region p{color:var(--muted);font-size:14px;margin-bottom:16px}
 @media(max-width:900px){.paths3,.regions{grid-template-columns:minmax(0,1fr)!important}}
 
+
+.dgm{padding:24px;margin-top:40px;transform:none;overflow-x:auto}.dgm svg{display:block;width:100%;height:auto;min-width:720px}.dgm-cap{font-size:12.5px;color:var(--muted);text-align:center;margin-top:14px}
+@media print{.dgm{background:#061247!important;overflow:visible}.dgm svg{min-width:0}}
 </style>
 </head>
 <body>
@@ -724,18 +727,21 @@ form.qf{background:#000;border:1px solid #1a2148;border-radius:14px;padding:40px
       <a href="prenes-home.html">Home</a>
       <div class="dd">
         <a href="prenes-products.html">Products<span class="caret">▾</span></a>
-        <div class="dd-menu"><a href="prenes-products.html#software">Security Platform Software<small>SIEM with AI analytics, multi-tenant, partner toolkit</small></a><a href="prenes-hardware.html">Hardware<small>TAP, Packet Broker, Sensor Platform, AI servers</small></a><a href="prenes-hardware.html#datasheets">Datasheets<small>TAP · Packet Broker · Sensor Platform</small></a></div>
+        <div class="dd-menu"><a href="prenes-products.html#software">AI SOC SecOps Predict Platform<small>Predictive, generative and agentic SecOps</small></a><a href="prenes-ai-scan-fix.html">AI Scan &amp; Fix Code<small>Find, prove, fix and re-test code flaws with AI</small></a><a href="prenes-hardware.html">Network Hardware<small>TAP, Packet Broker, Sensor Platform</small></a><a href="prenes-hardware.html#ai">AI Servers<small>On-premises GPU servers for AI workloads</small></a></div>
       </div>
       <div class="dd">
         <a href="prenes-services.html">Services<span class="caret">▾</span></a>
-        <div class="dd-menu"><a href="prenes-service-b.html">Managed Detection &amp; Response<small>24/7 monitoring and response by certified partners</small></a><a href="prenes-service-a.html">Exposure &amp; Compliance<small>Assets, vulnerabilities, configuration, reports</small></a><a href="prenes-packages.html">Subscription Tiers<small>Essentials · Professional · Enterprise</small></a><a href="prenes-services.html#professional">Professional Services<small>Assessment, pentest, SOC advisory, training</small></a></div>
+        <div class="dd-menu"><a href="prenes-service-b.html">Managed Detection &amp; Response<small>24/7 monitoring and response by certified partners</small></a><a href="prenes-services.html#hunting">Threat Hunting<small>Proactive hunts for finance threats</small></a><a href="prenes-services.html#ir">Incident Readiness &amp; Response<small>Retainer, DFIR, emergency response, tabletops</small></a><a href="prenes-services.html#professional">Assessments &amp; Advisory<small>Compromise assessment, app security, pentest</small></a><a href="prenes-packages.html">Subscription Tiers<small>Essentials · Professional · Enterprise</small></a></div>
       </div>
       <div class="dd">
         <a href="prenes-solutions.html">Solutions<span class="caret">▾</span></a>
         <div class="dd-menu"><a href="prenes-solution-banking.html">Banking<small>Core banking, SWIFT, cards, digital channels</small></a><a href="prenes-solution-insurance.html">Insurance<small>Policyholder data, agents, legacy systems</small></a><a href="prenes-solution-securities.html">Capital Markets<small>Trading, back office, investor portals</small></a><a href="prenes-solution-fintech.html">Fintech &amp; E-wallets<small>Cloud-native, API-first</small></a><a href="prenes-solution-lenders.html">Credit Institutions<small>Lenders and credit unions</small></a><a href="prenes-solution-platform.html">Platform &amp; Architecture<small>How data flows, hosting, trust</small></a></div>
       </div>
       <a href="prenes-partners.html" class="on">Partners</a>
-      <a href="prenes-resources.html">Resources</a>
+      <div class="dd">
+        <a href="prenes-resources.html">Resources<span class="caret">▾</span></a>
+        <div class="dd-menu"><a href="prenes-resources.html">Threat Research<small>Briefs, reports and compliance guides</small></a><a href="prenes-datasheets.html">Datasheets<small>Platform, AI Scan &amp; Fix Code and hardware</small></a></div>
+      </div>
       <a href="prenes-about.html">About us</a>
     </nav>
     <div class="nav-r">
@@ -752,7 +758,7 @@ form.qf{background:#000;border:1px solid #1a2148;border-radius:14px;padding:40px
     <div class="p-hero-in">
       <div>
         <h1 class="rv"><small>Partner Program</small>Run Your Security Services on Prenes.ai</h1>
-        <p class="lead rv">A ready-made platform for financial services: SIEM with AI, EDR, exposure management and collection hardware, multi-tenant and built for MSSPs. You operate the service and own the customer; Prenes.ai brings the platform, training and tier-3 support.</p>
+        <p class="lead rv">A ready-made portfolio for financial services: the AI SOC SecOps Predict Platform, AI Scan &amp; Fix Code and collection hardware, multi-tenant and built for MSSPs. You operate the service and own the customer; Prenes.ai brings the platform, training and tier-3 support.</p>
         <ul class="ticks rv">
           <li>Recurring subscription revenue, protected by deal registration</li>
           <li>No platform to build — one console for all your customers</li>
@@ -822,6 +828,7 @@ form.qf{background:#000;border:1px solid #1a2148;border-radius:14px;padding:40px
         <div class="flowmini"><span class="me">You</span><i>⇄</i><span>Prenes.ai</span></div>
       </div>
     </div>
+    <div class="card dgm rv" style="transform:none"><svg viewBox="0 0 1000 350" role="img" aria-label="Partner channel: Prenes.ai supports MSSP, reseller and technology partners; MSSP partners contract with and serve financial institutions"><defs><marker id="da" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0L10 5L0 10z" fill="#25c4f2"/></marker><marker id="dg" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0L10 5L0 10z" fill="#7d8bbf"/></marker></defs><g font-family="Inter, sans-serif"><rect x="15" y="120" width="200" height="110" rx="9" fill="#0f1c58" stroke="#25c4f2" stroke-width="1.3"/><text x="115.0" y="165" text-anchor="middle" fill="#fff" font-size="13" font-weight="600">Prenes.ai</text><text x="115.0" y="182" text-anchor="middle" fill="#9fb0e0" font-size="10.5">platform · hardware</text><text x="115.0" y="197" text-anchor="middle" fill="#9fb0e0" font-size="10.5">standards · tier-3</text><rect x="390" y="30" width="210" height="80" rx="9" fill="rgba(27,79,217,.45)" stroke="#25c4f2" stroke-width="1.3"/><text x="495.0" y="68" text-anchor="middle" fill="#fff" font-size="13" font-weight="600">MSSP / MDR partner</text><text x="495.0" y="84" text-anchor="middle" fill="#9fb0e0" font-size="10.5">operates 24/7 · owns SLA</text><rect x="390" y="145" width="210" height="80" rx="9" fill="rgba(10,26,107,.55)" stroke="rgba(130,165,255,.45)" stroke-width="1.3"/><text x="495.0" y="182" text-anchor="middle" fill="#fff" font-size="13" font-weight="600">Reseller / integrator</text><text x="495.0" y="200" text-anchor="middle" fill="#9fb0e0" font-size="10.5">sells · deploys</text><rect x="390" y="260" width="210" height="80" rx="9" fill="rgba(10,26,107,.55)" stroke="rgba(130,165,255,.45)" stroke-width="1.3"/><text x="495.0" y="298" text-anchor="middle" fill="#fff" font-size="13" font-weight="600">Technology partner</text><text x="495.0" y="314" text-anchor="middle" fill="#9fb0e0" font-size="10.5">firewall · identity · cloud</text><rect x="780" y="120" width="205" height="110" rx="9" fill="rgba(10,26,107,.55)" stroke="rgba(130,165,255,.45)" stroke-width="1.3"/><text x="882.5" y="165" text-anchor="middle" fill="#fff" font-size="13" font-weight="600">Financial institution</text><text x="882.5" y="182" text-anchor="middle" fill="#9fb0e0" font-size="10.5">one contract</text><text x="882.5" y="197" text-anchor="middle" fill="#9fb0e0" font-size="10.5">one service standard</text><path d="M215 140 L386 70" fill="none" stroke="#25c4f2" stroke-width="1.6" marker-end="url(#da)"/><text x="290" y="95" text-anchor="middle" fill="#aeeaff" font-size="10">platform · training · L3</text><path d="M215 175 L386 185" fill="none" stroke="#25c4f2" stroke-width="1.6" marker-end="url(#da)"/><text x="300" y="172" text-anchor="middle" fill="#aeeaff" font-size="10">discounts · deal registration</text><path d="M215 210 L386 300" fill="none" stroke="#7d8bbf" stroke-width="1.6" marker-end="url(#dg)" marker-start="url(#dg)"/><text x="290" y="270" text-anchor="middle" fill="#aeeaff" font-size="10">APIs · integration</text><path d="M600 70 L776 150" fill="none" stroke="#25c4f2" stroke-width="1.6" marker-end="url(#da)"/><text x="690" y="98" text-anchor="middle" fill="#aeeaff" font-size="10">contract · SLA · 24/7 service</text><path d="M600 185 L776 185" fill="none" stroke="#25c4f2" stroke-width="1.6" marker-end="url(#da)"/><text x="690" y="178" text-anchor="middle" fill="#aeeaff" font-size="10">sale · deployment</text><path d="M495 141 L495 114" fill="none" stroke="#7d8bbf" stroke-width="1.6" stroke-dasharray="6 5" marker-end="url(#dg)"/><text x="545" y="131" text-anchor="middle" fill="#aeeaff" font-size="10">operations</text></g></svg></div>
   </div>
 </section>
 <!-- ================= TIERS ================= -->
@@ -986,14 +993,14 @@ form.qf{background:#000;border:1px solid #1a2148;border-radius:14px;padding:40px
 <footer>
   <div class="wrap">
     <div class="f-top">
-      <div class="f-col"><h4>Products &amp; Services</h4><ul><li><a href="prenes-products.html">Security Platform</a></li><li><a href="prenes-hardware.html">Hardware</a></li><li><a href="prenes-service-b.html">Managed Detection &amp; Response</a></li><li><a href="prenes-service-a.html">Exposure &amp; Compliance</a></li><li><a href="prenes-services.html#professional">Professional Services</a></li></ul></div>
+      <div class="f-col"><h4>Products &amp; Services</h4><ul><li><a href="prenes-products.html#software">AI SOC SecOps Predict Platform</a></li><li><a href="prenes-ai-scan-fix.html">AI Scan &amp; Fix Code</a></li><li><a href="prenes-hardware.html">Hardware</a></li><li><a href="prenes-service-b.html">Managed Detection &amp; Response</a></li><li><a href="prenes-packages.html">Subscription Tiers</a></li><li><a href="prenes-services.html#ir">Incident Response</a></li></ul></div>
       <div class="f-col"><h4>Company</h4><ul><li><a href="prenes-about.html">About us</a></li><li><a href="prenes-partners.html">Partner Program</a></li><li><a href="prenes-solution-platform.html#trust">Trust &amp; Security</a></li><li><a href="prenes-about.html#careers">Careers</a></li><li><a href="prenes-about.html#contact">Contact</a></li></ul></div>
       <div class="f-col"><h4>Solutions &amp; Resources</h4>
         <ul style="display:grid;grid-template-columns:1fr 1fr;gap:9px 30px">
           <li><a href="prenes-solution-banking.html">Banking</a></li><li><a href="prenes-resources.html">Threat Research</a></li>
           <li><a href="prenes-solution-insurance.html">Insurance</a></li><li><a href="prenes-resources.html?cat=Compliance">Compliance Guides</a></li>
           <li><a href="prenes-solution-securities.html">Capital Markets</a></li><li><a href="prenes-solution-platform.html">Platform</a></li>
-          <li><a href="prenes-solution-fintech.html">Fintech</a></li><li><a href="prenes-hardware.html#datasheets">Datasheets</a></li>
+          <li><a href="prenes-solution-fintech.html">Fintech</a></li><li><a href="prenes-datasheets.html">Datasheets</a></li>
           <li><a href="prenes-solution-lenders.html">Credit Institutions</a></li>
         </ul></div>
     </div>

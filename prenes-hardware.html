@@ -663,6 +663,9 @@ section[id]{scroll-margin-top:130px}
 .ds-card h3{font-size:22px;margin:10px 0 8px}.ds-card p{color:var(--muted);font-size:14px;margin-bottom:18px}
 @media(max-width:900px){.ai-soon{flex-direction:column;align-items:flex-start;padding:26px}.ds-cards{grid-template-columns:minmax(0,1fr)}}
 
+
+.dgm{padding:24px;margin-top:40px;transform:none;overflow-x:auto}.dgm svg{display:block;width:100%;height:auto;min-width:720px}.dgm-cap{font-size:12.5px;color:var(--muted);text-align:center;margin-top:14px}
+@media print{.dgm{background:#061247!important;overflow:visible}.dgm svg{min-width:0}}
 </style>
 </head>
 <body>
@@ -676,18 +679,21 @@ section[id]{scroll-margin-top:130px}
       <a href="prenes-home.html">Home</a>
       <div class="dd">
         <a href="prenes-products.html" class="on">Products<span class="caret">▾</span></a>
-        <div class="dd-menu"><a href="prenes-products.html#software">Security Platform Software<small>SIEM with AI analytics, multi-tenant, partner toolkit</small></a><a href="prenes-hardware.html">Hardware<small>TAP, Packet Broker, Sensor Platform, AI servers</small></a><a href="prenes-hardware.html#datasheets">Datasheets<small>TAP · Packet Broker · Sensor Platform</small></a></div>
+        <div class="dd-menu"><a href="prenes-products.html#software">AI SOC SecOps Predict Platform<small>Predictive, generative and agentic SecOps</small></a><a href="prenes-ai-scan-fix.html">AI Scan &amp; Fix Code<small>Find, prove, fix and re-test code flaws with AI</small></a><a href="prenes-hardware.html">Network Hardware<small>TAP, Packet Broker, Sensor Platform</small></a><a href="prenes-hardware.html#ai">AI Servers<small>On-premises GPU servers for AI workloads</small></a></div>
       </div>
       <div class="dd">
         <a href="prenes-services.html">Services<span class="caret">▾</span></a>
-        <div class="dd-menu"><a href="prenes-service-b.html">Managed Detection &amp; Response<small>24/7 monitoring and response by certified partners</small></a><a href="prenes-service-a.html">Exposure &amp; Compliance<small>Assets, vulnerabilities, configuration, reports</small></a><a href="prenes-packages.html">Subscription Tiers<small>Essentials · Professional · Enterprise</small></a><a href="prenes-services.html#professional">Professional Services<small>Assessment, pentest, SOC advisory, training</small></a></div>
+        <div class="dd-menu"><a href="prenes-service-b.html">Managed Detection &amp; Response<small>24/7 monitoring and response by certified partners</small></a><a href="prenes-services.html#hunting">Threat Hunting<small>Proactive hunts for finance threats</small></a><a href="prenes-services.html#ir">Incident Readiness &amp; Response<small>Retainer, DFIR, emergency response, tabletops</small></a><a href="prenes-services.html#professional">Assessments &amp; Advisory<small>Compromise assessment, app security, pentest</small></a><a href="prenes-packages.html">Subscription Tiers<small>Essentials · Professional · Enterprise</small></a></div>
       </div>
       <div class="dd">
         <a href="prenes-solutions.html">Solutions<span class="caret">▾</span></a>
         <div class="dd-menu"><a href="prenes-solution-banking.html">Banking<small>Core banking, SWIFT, cards, digital channels</small></a><a href="prenes-solution-insurance.html">Insurance<small>Policyholder data, agents, legacy systems</small></a><a href="prenes-solution-securities.html">Capital Markets<small>Trading, back office, investor portals</small></a><a href="prenes-solution-fintech.html">Fintech &amp; E-wallets<small>Cloud-native, API-first</small></a><a href="prenes-solution-lenders.html">Credit Institutions<small>Lenders and credit unions</small></a><a href="prenes-solution-platform.html">Platform &amp; Architecture<small>How data flows, hosting, trust</small></a></div>
       </div>
       <a href="prenes-partners.html">Partners</a>
-      <a href="prenes-resources.html">Resources</a>
+      <div class="dd">
+        <a href="prenes-resources.html">Resources<span class="caret">▾</span></a>
+        <div class="dd-menu"><a href="prenes-resources.html">Threat Research<small>Briefs, reports and compliance guides</small></a><a href="prenes-datasheets.html">Datasheets<small>Platform, AI Scan &amp; Fix Code and hardware</small></a></div>
+      </div>
       <a href="prenes-about.html">About us</a>
     </nav>
     <div class="nav-r">
@@ -827,9 +833,9 @@ section[id]{scroll-margin-top:130px}
       </svg></div>
     </div>
 
-    <div class="card ai-soon rv" style="transform:none">
-      <div><span class="k">04 — AI SERVERS</span><h3>Prenes.ai AI Servers <em class="soon">Coming soon</em></h3>
-      <p>On-premises AI analysis for customers who do not want all data to leave their site — the server analyses locally and sends only results or reduced data to the platform. Included in Enterprise. Specifications and pricing will be announced.</p>
+    <div class="card ai-soon rv" id="ai" style="transform:none">
+      <div><span class="k">04 — AI SERVERS</span><h3>Prenes.ai AI Servers</h3>
+      <p>GPU servers for on-premises AI workloads — local models for the AI SOC platform, private code scanning, and other AI that must stay inside your network. From single-GPU workstations to multi-GPU data-center servers, configured per project with the GPU memory your models need.</p>
       <p class="note">High-end accelerators are subject to U.S. export controls. AI servers are quoted per project: each order is classified, the customer is screened, and an export license is obtained where required.</p></div>
       <a href="#interest" class="btn btn-light">Register interest ↗</a>
     </div>
@@ -853,21 +859,8 @@ section[id]{scroll-margin-top:130px}
 <section class="sec glow-bg" id="together" style="padding-top:20px">
   <div class="wrap">
     <h2 class="h-sec rv">How They<span>Work Together</span></h2>
-    <p class="sub rv">Copy, organize, collect — then monitor.</p>
-    <div class="card arch rv" style="transform:none">
-      <svg viewBox="0 0 1000 200" role="img" aria-label="Network links to TAP, TAP to Packet Broker, Packet Broker to Sensor Platform and other tools, Sensor Platform to Prenes.ai monitoring">
-        <defs><marker id="ah3" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0L10 5L0 10z" fill="#25c4f2"/></marker></defs>
-        <g font-family="Inter, sans-serif" text-anchor="middle">
-          <rect x="10" y="60" width="150" height="80" rx="10" fill="rgba(10,26,107,.5)" stroke="rgba(130,165,255,.35)"/><text x="85" y="96" fill="#fff" font-size="14">Network links</text><text x="85" y="116" fill="#94a1cc" font-size="11">core · internet · DMZ</text>
-          <rect x="210" y="60" width="150" height="80" rx="10" fill="rgba(12,40,150,.55)" stroke="#5b8cff"/><text x="285" y="96" fill="#fff" font-size="14">TAP</text><text x="285" y="116" fill="#94a1cc" font-size="11">copy traffic</text>
-          <rect x="410" y="60" width="150" height="80" rx="10" fill="rgba(12,40,150,.55)" stroke="#5b8cff"/><text x="485" y="96" fill="#fff" font-size="14">Packet Broker</text><text x="485" y="116" fill="#94a1cc" font-size="11">aggregate · filter</text>
-          <rect x="610" y="20" width="160" height="70" rx="10" fill="rgba(12,40,150,.55)" stroke="#25c4f2"/><text x="690" y="52" fill="#fff" font-size="14">Sensor Platform</text><text x="690" y="72" fill="#94a1cc" font-size="11">collect · pre-filter</text>
-          <rect x="610" y="120" width="160" height="60" rx="10" fill="rgba(10,26,107,.5)" stroke="rgba(130,165,255,.35)"/><text x="690" y="155" fill="#c8d2f5" font-size="12">Your other tools</text>
-          <rect x="820" y="20" width="170" height="70" rx="10" fill="rgba(27,79,217,.4)" stroke="#25c4f2"/><text x="905" y="52" fill="#fff" font-size="14">Prenes.ai Platform</text><text x="905" y="72" fill="#94a1cc" font-size="11">24/7 monitoring</text>
-        </g>
-        <g stroke="#25c4f2" stroke-width="1.5" fill="none" marker-end="url(#ah3)"><path d="M160 100 H206"/><path d="M360 100 H406"/><path d="M560 90 L606 60"/><path d="M560 110 L606 145"/><path d="M770 55 H816" stroke-dasharray="6 5"/></g>
-      </svg>
-    </div>
+    <p class="sub rv">Typical data-center deployment: TAPs on each zone, a Packet Broker to organize traffic, the Sensor Platform and AI server on site.</p>
+    <div class="card dgm rv" style="transform:none"><svg viewBox="0 0 1000 385" role="img" aria-label="TAPs on internet edge, core, DMZ and payment zones feed a Packet Broker, which distributes traffic to the Sensor Platform and other tools; the sensor forwards to the platform and an AI server analyses locally"><defs><marker id="da" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0L10 5L0 10z" fill="#25c4f2"/></marker><marker id="dg" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0L10 5L0 10z" fill="#7d8bbf"/></marker></defs><g font-family="Inter, sans-serif"><rect x="15" y="25" width="175" height="350" rx="12" fill="rgba(91,140,255,.04)" stroke="#5b8cff" stroke-opacity=".55" stroke-dasharray="6 5"/><text x="29" y="45" fill="#aeeaff" font-size="10.5" letter-spacing="1.6">NETWORK ZONES</text><rect x="30" y="55" width="145" height="52" rx="9" fill="rgba(10,26,107,.55)" stroke="rgba(130,165,255,.45)" stroke-width="1.3"/><text x="102.5" y="86" text-anchor="middle" fill="#fff" font-size="13" font-weight="600">Internet edge</text><rect x="230" y="61" width="70" height="40" rx="9" fill="#0f1c58" stroke="#25c4f2" stroke-width="1.3"/><text x="265.0" y="86" text-anchor="middle" fill="#fff" font-size="13" font-weight="600">TAP</text><path d="M175 81 L226 81" fill="none" stroke="#25c4f2" stroke-width="1.6" marker-end="url(#da)"/><path d="M300 81 L340 81 L340 195 L376 195" fill="none" stroke="#25c4f2" stroke-width="1.6" marker-end="url(#da)"/><rect x="30" y="135" width="145" height="52" rx="9" fill="rgba(10,26,107,.55)" stroke="rgba(130,165,255,.45)" stroke-width="1.3"/><text x="102.5" y="166" text-anchor="middle" fill="#fff" font-size="13" font-weight="600">Core</text><rect x="230" y="141" width="70" height="40" rx="9" fill="#0f1c58" stroke="#25c4f2" stroke-width="1.3"/><text x="265.0" y="166" text-anchor="middle" fill="#fff" font-size="13" font-weight="600">TAP</text><path d="M175 161 L226 161" fill="none" stroke="#25c4f2" stroke-width="1.6" marker-end="url(#da)"/><path d="M300 161 L376 195" fill="none" stroke="#25c4f2" stroke-width="1.6" marker-end="url(#da)"/><rect x="30" y="215" width="145" height="52" rx="9" fill="rgba(10,26,107,.55)" stroke="rgba(130,165,255,.45)" stroke-width="1.3"/><text x="102.5" y="246" text-anchor="middle" fill="#fff" font-size="13" font-weight="600">DMZ</text><rect x="230" y="221" width="70" height="40" rx="9" fill="#0f1c58" stroke="#25c4f2" stroke-width="1.3"/><text x="265.0" y="246" text-anchor="middle" fill="#fff" font-size="13" font-weight="600">TAP</text><path d="M175 241 L226 241" fill="none" stroke="#25c4f2" stroke-width="1.6" marker-end="url(#da)"/><path d="M300 241 L376 195" fill="none" stroke="#25c4f2" stroke-width="1.6" marker-end="url(#da)"/><rect x="30" y="295" width="145" height="52" rx="9" fill="rgba(10,26,107,.55)" stroke="rgba(130,165,255,.45)" stroke-width="1.3"/><text x="102.5" y="326" text-anchor="middle" fill="#fff" font-size="13" font-weight="600">Payment / SWIFT</text><rect x="230" y="301" width="70" height="40" rx="9" fill="#0f1c58" stroke="#25c4f2" stroke-width="1.3"/><text x="265.0" y="326" text-anchor="middle" fill="#fff" font-size="13" font-weight="600">TAP</text><path d="M175 321 L226 321" fill="none" stroke="#25c4f2" stroke-width="1.6" marker-end="url(#da)"/><path d="M300 321 L340 321 L340 195 L376 195" fill="none" stroke="#25c4f2" stroke-width="1.6" marker-end="url(#da)"/><rect x="380" y="150" width="150" height="90" rx="9" fill="rgba(27,79,217,.45)" stroke="#25c4f2" stroke-width="1.3"/><text x="455.0" y="185" text-anchor="middle" fill="#fff" font-size="13" font-weight="600">Packet Broker</text><text x="455.0" y="202" text-anchor="middle" fill="#9fb0e0" font-size="10.5">aggregate · filter</text><text x="455.0" y="217" text-anchor="middle" fill="#9fb0e0" font-size="10.5">replicate · load-share</text><rect x="600" y="45" width="170" height="62" rx="9" fill="#0f1c58" stroke="#25c4f2" stroke-width="1.3"/><text x="685.0" y="74" text-anchor="middle" fill="#fff" font-size="13" font-weight="600">Sensor Platform</text><text x="685.0" y="90" text-anchor="middle" fill="#9fb0e0" font-size="10.5">collect · pre-filter</text><rect x="600" y="165" width="170" height="62" rx="9" fill="rgba(10,26,107,.55)" stroke="rgba(130,165,255,.45)" stroke-width="1.3"/><text x="685.0" y="194" text-anchor="middle" fill="#fff" font-size="13" font-weight="600">IDS / NDR / APM</text><text x="685.0" y="210" text-anchor="middle" fill="#9fb0e0" font-size="10.5">your other tools</text><rect x="600" y="290" width="170" height="62" rx="9" fill="rgba(62,224,161,.10)" stroke="rgba(62,224,161,.6)" stroke-width="1.3"/><text x="685.0" y="318" text-anchor="middle" fill="#fff" font-size="13" font-weight="600">AI server</text><text x="685.0" y="336" text-anchor="middle" fill="#9fb0e0" font-size="10.5">on-prem AI analysis</text><rect x="820" y="45" width="165" height="62" rx="9" fill="rgba(27,79,217,.45)" stroke="#25c4f2" stroke-width="1.3"/><text x="902.5" y="74" text-anchor="middle" fill="#fff" font-size="13" font-weight="600">AI SOC platform</text><text x="902.5" y="90" text-anchor="middle" fill="#9fb0e0" font-size="10.5">Canada / U.S. or on-prem</text><path d="M530 180 L565 180 L565 76 L596 76" fill="none" stroke="#25c4f2" stroke-width="1.6" marker-end="url(#da)"/><path d="M530 196 L596 196" fill="none" stroke="#25c4f2" stroke-width="1.6" marker-end="url(#da)"/><path d="M770 76 L816 76" fill="none" stroke="#25c4f2" stroke-width="1.6" marker-end="url(#da)"/><text x="793" y="68" text-anchor="middle" fill="#aeeaff" font-size="10">encrypted · outbound</text><path d="M600 92 L585 92 L585 320 L596 320" fill="none" stroke="#25c4f2" stroke-width="1.6" stroke-dasharray="6 5" marker-end="url(#da)"/><text x="565" y="300" text-anchor="middle" fill="#aeeaff" font-size="10">local</text><path d="M770 320 L900 320 L900 111" fill="none" stroke="#25c4f2" stroke-width="1.6" stroke-dasharray="6 5" marker-end="url(#da)"/><text x="838" y="312" text-anchor="middle" fill="#aeeaff" font-size="10">results only</text></g></svg></div>
   </div>
 </section>
 
@@ -966,14 +959,14 @@ section[id]{scroll-margin-top:130px}
 <footer>
   <div class="wrap">
     <div class="f-top">
-      <div class="f-col"><h4>Products &amp; Services</h4><ul><li><a href="prenes-products.html">Security Platform</a></li><li><a href="prenes-hardware.html">Hardware</a></li><li><a href="prenes-service-b.html">Managed Detection &amp; Response</a></li><li><a href="prenes-service-a.html">Exposure &amp; Compliance</a></li><li><a href="prenes-services.html#professional">Professional Services</a></li></ul></div>
+      <div class="f-col"><h4>Products &amp; Services</h4><ul><li><a href="prenes-products.html#software">AI SOC SecOps Predict Platform</a></li><li><a href="prenes-ai-scan-fix.html">AI Scan &amp; Fix Code</a></li><li><a href="prenes-hardware.html">Hardware</a></li><li><a href="prenes-service-b.html">Managed Detection &amp; Response</a></li><li><a href="prenes-packages.html">Subscription Tiers</a></li><li><a href="prenes-services.html#ir">Incident Response</a></li></ul></div>
       <div class="f-col"><h4>Company</h4><ul><li><a href="prenes-about.html">About us</a></li><li><a href="prenes-partners.html">Partner Program</a></li><li><a href="prenes-solution-platform.html#trust">Trust &amp; Security</a></li><li><a href="prenes-about.html#careers">Careers</a></li><li><a href="prenes-about.html#contact">Contact</a></li></ul></div>
       <div class="f-col"><h4>Solutions &amp; Resources</h4>
         <ul style="display:grid;grid-template-columns:1fr 1fr;gap:9px 30px">
           <li><a href="prenes-solution-banking.html">Banking</a></li><li><a href="prenes-resources.html">Threat Research</a></li>
           <li><a href="prenes-solution-insurance.html">Insurance</a></li><li><a href="prenes-resources.html?cat=Compliance">Compliance Guides</a></li>
           <li><a href="prenes-solution-securities.html">Capital Markets</a></li><li><a href="prenes-solution-platform.html">Platform</a></li>
-          <li><a href="prenes-solution-fintech.html">Fintech</a></li><li><a href="prenes-hardware.html#datasheets">Datasheets</a></li>
+          <li><a href="prenes-solution-fintech.html">Fintech</a></li><li><a href="prenes-datasheets.html">Datasheets</a></li>
           <li><a href="prenes-solution-lenders.html">Credit Institutions</a></li>
         </ul></div>
     </div>

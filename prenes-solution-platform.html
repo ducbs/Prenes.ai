@@ -795,6 +795,9 @@ form.qf{background:#000;border:1px solid #1a2148;border-radius:14px;padding:40px
 .segs input{width:auto;accent-color:var(--cyan)}
 @media (max-width:820px){.paths{grid-template-columns:1fr}}
 
+
+.dgm{padding:24px;margin-top:40px;transform:none;overflow-x:auto}.dgm svg{display:block;width:100%;height:auto;min-width:720px}.dgm-cap{font-size:12.5px;color:var(--muted);text-align:center;margin-top:14px}
+@media print{.dgm{background:#061247!important;overflow:visible}.dgm svg{min-width:0}}
 </style>
 </head>
 <body>
@@ -808,18 +811,21 @@ form.qf{background:#000;border:1px solid #1a2148;border-radius:14px;padding:40px
       <a href="prenes-home.html">Home</a>
       <div class="dd">
         <a href="prenes-products.html">Products<span class="caret">▾</span></a>
-        <div class="dd-menu"><a href="prenes-products.html#software">Security Platform Software<small>SIEM with AI analytics, multi-tenant, partner toolkit</small></a><a href="prenes-hardware.html">Hardware<small>TAP, Packet Broker, Sensor Platform, AI servers</small></a><a href="prenes-hardware.html#datasheets">Datasheets<small>TAP · Packet Broker · Sensor Platform</small></a></div>
+        <div class="dd-menu"><a href="prenes-products.html#software">AI SOC SecOps Predict Platform<small>Predictive, generative and agentic SecOps</small></a><a href="prenes-ai-scan-fix.html">AI Scan &amp; Fix Code<small>Find, prove, fix and re-test code flaws with AI</small></a><a href="prenes-hardware.html">Network Hardware<small>TAP, Packet Broker, Sensor Platform</small></a><a href="prenes-hardware.html#ai">AI Servers<small>On-premises GPU servers for AI workloads</small></a></div>
       </div>
       <div class="dd">
         <a href="prenes-services.html">Services<span class="caret">▾</span></a>
-        <div class="dd-menu"><a href="prenes-service-b.html">Managed Detection &amp; Response<small>24/7 monitoring and response by certified partners</small></a><a href="prenes-service-a.html">Exposure &amp; Compliance<small>Assets, vulnerabilities, configuration, reports</small></a><a href="prenes-packages.html">Subscription Tiers<small>Essentials · Professional · Enterprise</small></a><a href="prenes-services.html#professional">Professional Services<small>Assessment, pentest, SOC advisory, training</small></a></div>
+        <div class="dd-menu"><a href="prenes-service-b.html">Managed Detection &amp; Response<small>24/7 monitoring and response by certified partners</small></a><a href="prenes-services.html#hunting">Threat Hunting<small>Proactive hunts for finance threats</small></a><a href="prenes-services.html#ir">Incident Readiness &amp; Response<small>Retainer, DFIR, emergency response, tabletops</small></a><a href="prenes-services.html#professional">Assessments &amp; Advisory<small>Compromise assessment, app security, pentest</small></a><a href="prenes-packages.html">Subscription Tiers<small>Essentials · Professional · Enterprise</small></a></div>
       </div>
       <div class="dd">
         <a href="prenes-solutions.html" class="on">Solutions<span class="caret">▾</span></a>
         <div class="dd-menu"><a href="prenes-solution-banking.html">Banking<small>Core banking, SWIFT, cards, digital channels</small></a><a href="prenes-solution-insurance.html">Insurance<small>Policyholder data, agents, legacy systems</small></a><a href="prenes-solution-securities.html">Capital Markets<small>Trading, back office, investor portals</small></a><a href="prenes-solution-fintech.html">Fintech &amp; E-wallets<small>Cloud-native, API-first</small></a><a href="prenes-solution-lenders.html">Credit Institutions<small>Lenders and credit unions</small></a><a href="prenes-solution-platform.html">Platform &amp; Architecture<small>How data flows, hosting, trust</small></a></div>
       </div>
       <a href="prenes-partners.html">Partners</a>
-      <a href="prenes-resources.html">Resources</a>
+      <div class="dd">
+        <a href="prenes-resources.html">Resources<span class="caret">▾</span></a>
+        <div class="dd-menu"><a href="prenes-resources.html">Threat Research<small>Briefs, reports and compliance guides</small></a><a href="prenes-datasheets.html">Datasheets<small>Platform, AI Scan &amp; Fix Code and hardware</small></a></div>
+      </div>
       <a href="prenes-about.html">About us</a>
     </nav>
     <div class="nav-r">
@@ -854,8 +860,8 @@ form.qf{background:#000;border:1px solid #1a2148;border-radius:14px;padding:40px
           <svg viewBox="0 0 420 300" width="100%" aria-hidden="true">
             <g font-family="Inter, sans-serif" text-anchor="middle">
               <rect x="20" y="16" width="380" height="54" rx="8" fill="rgba(10,26,107,.6)" stroke="rgba(62,224,161,.55)"/><text x="210" y="40" fill="#fff" font-size="13">Customer portal · reports · alerts</text><text x="210" y="58" fill="#94a1cc" font-size="10.5">per-tenant access</text>
-              <rect x="20" y="84" width="185" height="96" rx="8" fill="rgba(27,79,217,.35)" stroke="#25c4f2"/><text x="112" y="116" fill="#fff" font-size="13">Exposure</text><text x="112" y="134" fill="#fff" font-size="13">Management</text><text x="112" y="156" fill="#94a1cc" font-size="10.5">assets · vulns · config</text>
-              <rect x="215" y="84" width="185" height="96" rx="8" fill="rgba(27,79,217,.35)" stroke="#25c4f2"/><text x="307" y="116" fill="#fff" font-size="13">Monitoring</text><text x="307" y="134" fill="#fff" font-size="13">SIEM · EDR · AI</text><text x="307" y="156" fill="#94a1cc" font-size="10.5">detection · investigation</text>
+              <rect x="20" y="84" width="185" height="96" rx="8" fill="rgba(27,79,217,.35)" stroke="#25c4f2"/><text x="112" y="116" fill="#fff" font-size="13">Tenant &amp;</text><text x="112" y="134" fill="#fff" font-size="13">Device Mgmt</text><text x="112" y="156" fill="#94a1cc" font-size="10.5">roles · health · updates</text>
+              <rect x="215" y="84" width="185" height="96" rx="8" fill="rgba(27,79,217,.35)" stroke="#25c4f2"/><text x="307" y="116" fill="#fff" font-size="13">Monitoring</text><text x="307" y="134" fill="#fff" font-size="13">AI SOC · Scan &amp; Fix</text><text x="307" y="156" fill="#94a1cc" font-size="10.5">detection · investigation</text>
               <rect x="20" y="194" width="380" height="40" rx="8" fill="rgba(12,40,150,.5)" stroke="#5b8cff"/><text x="210" y="219" fill="#c8d2f5" font-size="12">Tenant A · Tenant B · Tenant C · …</text>
               <rect x="20" y="246" width="380" height="40" rx="8" fill="rgba(10,26,107,.6)" stroke="rgba(130,165,255,.4)"/><text x="210" y="271" fill="#aeeaff" font-size="11.5" letter-spacing="2">CANADA / U.S. · 2 REGIONS</text>
             </g>
@@ -882,13 +888,13 @@ form.qf{background:#000;border:1px solid #1a2148;border-radius:14px;padding:40px
         <g font-family="Inter, sans-serif">
           <rect x="10" y="30" width="230" height="240" rx="10" fill="rgba(10,26,107,.5)" stroke="rgba(130,165,255,.35)"/>
           <text x="30" y="58" fill="#aeeaff" font-size="12" letter-spacing="2">YOUR SITES</text>
-          <g font-size="13" fill="#d3dbf8"><circle cx="36" cy="92" r="4" fill="#25c4f2"/><text x="50" y="96">Endpoint agents</text><circle cx="36" cy="126" r="4" fill="#25c4f2"/><text x="50" y="130">TAP · Packet Broker</text><circle cx="36" cy="160" r="4" fill="#25c4f2"/><text x="50" y="164">AI server (optional)</text><circle cx="36" cy="194" r="4" fill="#25c4f2"/><text x="50" y="198">Sensor Platform</text><circle cx="36" cy="236" r="4" fill="#3ee0a1"/><text x="50" y="240" fill="#3ee0a1">Customer</text></g>
+          <g font-size="13" fill="#d3dbf8"><circle cx="36" cy="92" r="4" fill="#25c4f2"/><text x="50" y="96">Server &amp; app logs</text><circle cx="36" cy="126" r="4" fill="#25c4f2"/><text x="50" y="130">TAP · Packet Broker</text><circle cx="36" cy="160" r="4" fill="#25c4f2"/><text x="50" y="164">AI server (optional)</text><circle cx="36" cy="194" r="4" fill="#25c4f2"/><text x="50" y="198">Sensor Platform</text><circle cx="36" cy="236" r="4" fill="#3ee0a1"/><text x="50" y="240" fill="#3ee0a1">Customer</text></g>
           <line x1="240" y1="140" x2="316" y2="140" stroke="#25c4f2" stroke-width="1.5" stroke-dasharray="6 5" marker-end="url(#pa1)"/>
           <text x="278" y="128" text-anchor="middle" fill="#aeeaff" font-size="11">encrypted</text>
           <rect x="320" y="20" width="420" height="250" rx="12" fill="rgba(27,79,217,.22)" stroke="#25c4f2"/>
           <text x="530" y="46" text-anchor="middle" fill="#aeeaff" font-size="11.5" letter-spacing="2">PRENES.AI PLATFORM · CANADA / U.S.</text>
-          <rect x="340" y="62" width="185" height="96" rx="8" fill="rgba(12,40,150,.55)" stroke="#5b8cff"/><text x="432" y="96" text-anchor="middle" fill="#fff" font-size="14">Exposure Management</text><text x="432" y="118" text-anchor="middle" fill="#94a1cc" font-size="11">cloud or private</text><text x="432" y="136" text-anchor="middle" fill="#94a1cc" font-size="11">assets · vulns · config</text>
-          <rect x="535" y="62" width="185" height="96" rx="8" fill="rgba(12,40,150,.55)" stroke="#5b8cff"/><text x="627" y="96" text-anchor="middle" fill="#fff" font-size="14">Monitoring</text><text x="627" y="118" text-anchor="middle" fill="#94a1cc" font-size="11">SIEM + AI analysis</text><text x="627" y="136" text-anchor="middle" fill="#94a1cc" font-size="11">EDR · MDR</text>
+          <rect x="340" y="62" width="185" height="96" rx="8" fill="rgba(12,40,150,.55)" stroke="#5b8cff"/><text x="432" y="96" text-anchor="middle" fill="#fff" font-size="14">Tenant &amp; Device Mgmt</text><text x="432" y="118" text-anchor="middle" fill="#94a1cc" font-size="11">partner console</text><text x="432" y="136" text-anchor="middle" fill="#94a1cc" font-size="11">roles · health · updates</text>
+          <rect x="535" y="62" width="185" height="96" rx="8" fill="rgba(12,40,150,.55)" stroke="#5b8cff"/><text x="627" y="96" text-anchor="middle" fill="#fff" font-size="14">Monitoring</text><text x="627" y="118" text-anchor="middle" fill="#94a1cc" font-size="11">AI SOC · Predict</text><text x="627" y="136" text-anchor="middle" fill="#94a1cc" font-size="11">AppSec · MDR</text>
           <rect x="340" y="170" width="380" height="40" rx="8" fill="rgba(10,26,107,.6)" stroke="rgba(130,165,255,.4)"/><text x="530" y="195" text-anchor="middle" fill="#c8d2f5" font-size="12">One isolated tenant per customer</text>
           <rect x="340" y="220" width="380" height="36" rx="8" fill="rgba(10,26,107,.6)" stroke="rgba(130,165,255,.4)"/><text x="530" y="243" text-anchor="middle" fill="#c8d2f5" font-size="12">Partner console · APIs · customer portal</text>
           <line x1="740" y1="140" x2="796" y2="140" stroke="#25c4f2" stroke-width="1.5" marker-end="url(#pa1)"/>
@@ -914,9 +920,8 @@ form.qf{background:#000;border:1px solid #1a2148;border-radius:14px;padding:40px
       <table class="cmp sla">
         <thead><tr><th style="width:26%">Component</th><th>What it does</th><th>Where it runs</th></tr></thead>
         <tbody>
-          <tr><td>SIEM + AI analytics</td><td class="m">Collects logs and traffic, detects with rules and AI models, groups alerts into incidents</td><td class="m">Platform in Canada / U.S.</td></tr>
-          <tr><td>EDR / MDR</td><td class="m">Agents on workstations and servers detect and contain threats</td><td class="m">Your endpoints + platform</td></tr>
-          <tr><td>Exposure &amp; compliance</td><td class="m">Assets, vulnerabilities, configuration and framework reports</td><td class="m">Cloud or private cloud, per module</td></tr>
+          <tr><td>AI SOC SecOps Predict Platform</td><td class="m">Collects logs and traffic, detects with rules and AI models, groups alerts into incidents</td><td class="m">Platform in Canada / U.S.</td></tr>
+          <tr><td>AI Scan &amp; Fix Code</td><td class="m">Finds, proves and fixes flaws in application code, web apps and cloud</td><td class="m">Your repositories, CI or on-premises</td></tr>
           <tr><td>Collection hardware</td><td class="m">TAP, Packet Broker and Sensor Platform copy, organize and pre-filter data</td><td class="m">Your sites</td></tr>
           <tr><td>AI server (optional)</td><td class="m">On-premises analysis when data should not leave the site</td><td class="m">Your sites</td></tr>
           <tr><td>Partner console &amp; APIs</td><td class="m">Per-tenant dashboards, playbooks, reports; open APIs for ticketing and automation</td><td class="m">Platform</td></tr>
@@ -949,6 +954,7 @@ form.qf{background:#000;border:1px solid #1a2148;border-radius:14px;padding:40px
       <div class="card ben rv"><div class="ic"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><rect x="3" y="4" width="8" height="8" rx="1.5"/><rect x="13" y="4" width="8" height="8" rx="1.5"/><rect x="3" y="14" width="8" height="6" rx="1.5"/><rect x="13" y="14" width="8" height="6" rx="1.5"/></svg></div><h3>Logged vendor access</h3><p>Prenes.ai staff access requires approval and every access is logged.</p></div>
       <div class="card ben rv"><div class="ic"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><rect x="5" y="3" width="14" height="18" rx="2"/><path d="M9 8h6M9 12h6M9 16h3"/></svg></div><h3>Processor, in writing</h3><p>Prenes.ai acts as data processor; your partner and you are controllers, as set out in the contract.</p></div>
     </div>
+    <div class="card dgm rv" style="transform:none"><svg viewBox="0 0 1000 365" role="img" aria-label="Multi-tenant platform in two regions: each customer is an isolated tenant, each partner sees only its customers, vendor access is approved and logged, and local nodes are available when law requires"><defs><marker id="da" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0L10 5L0 10z" fill="#25c4f2"/></marker><marker id="dg" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0L10 5L0 10z" fill="#7d8bbf"/></marker></defs><g font-family="Inter, sans-serif"><rect x="190" y="25" width="620" height="225" rx="12" fill="rgba(91,140,255,.04)" stroke="#5b8cff" stroke-opacity=".55" stroke-dasharray="6 5"/><text x="204" y="45" fill="#aeeaff" font-size="10.5" letter-spacing="1.6">PRENES.AI PLATFORM · REGION A (CANADA) ⇄ REGION B (U.S.)</text><rect x="210" y="70" width="135" height="60" rx="9" fill="rgba(27,79,217,.45)" stroke="#25c4f2" stroke-width="1.3"/><text x="277.5" y="98" text-anchor="middle" fill="#fff" font-size="13" font-weight="600">Tenant · Bank A</text><text x="277.5" y="114" text-anchor="middle" fill="#9fb0e0" font-size="10.5">shared cluster</text><rect x="358" y="70" width="135" height="60" rx="9" fill="rgba(27,79,217,.45)" stroke="#25c4f2" stroke-width="1.3"/><text x="425.5" y="98" text-anchor="middle" fill="#fff" font-size="13" font-weight="600">Tenant · Insurer B</text><text x="425.5" y="114" text-anchor="middle" fill="#9fb0e0" font-size="10.5">shared cluster</text><rect x="506" y="70" width="135" height="60" rx="9" fill="rgba(27,79,217,.45)" stroke="#25c4f2" stroke-width="1.3"/><text x="573.5" y="98" text-anchor="middle" fill="#fff" font-size="13" font-weight="600">Tenant · Fintech C</text><text x="573.5" y="114" text-anchor="middle" fill="#9fb0e0" font-size="10.5">shared cluster</text><rect x="654" y="70" width="135" height="60" rx="9" fill="#0f1c58" stroke="#25c4f2" stroke-width="1.3"/><text x="721.5" y="98" text-anchor="middle" fill="#fff" font-size="13" font-weight="600">Dedicated tenant</text><text x="721.5" y="114" text-anchor="middle" fill="#9fb0e0" font-size="10.5">Enterprise</text><rect x="210" y="160" width="580" height="45" rx="9" fill="rgba(10,26,107,.55)" stroke="rgba(130,165,255,.45)" stroke-width="1.3"/><text x="500.0" y="188" text-anchor="middle" fill="#fff" font-size="13" font-weight="600">Per-tenant encryption keys · role-based access · audit log</text><rect x="250" y="295" width="170" height="55" rx="9" fill="rgba(10,26,107,.55)" stroke="rgba(130,165,255,.45)" stroke-width="1.3"/><text x="335.0" y="320" text-anchor="middle" fill="#fff" font-size="13" font-weight="600">MSSP partner X</text><text x="335.0" y="337" text-anchor="middle" fill="#9fb0e0" font-size="10.5">sees A and B only</text><rect x="560" y="295" width="170" height="55" rx="9" fill="rgba(10,26,107,.55)" stroke="rgba(130,165,255,.45)" stroke-width="1.3"/><text x="645.0" y="320" text-anchor="middle" fill="#fff" font-size="13" font-weight="600">MSSP partner Y</text><text x="645.0" y="337" text-anchor="middle" fill="#9fb0e0" font-size="10.5">sees C and D only</text><path d="M320 291 L277 134" fill="none" stroke="#7d8bbf" stroke-width="1.6" marker-end="url(#dg)"/><path d="M350 291 L425 134" fill="none" stroke="#7d8bbf" stroke-width="1.6" marker-end="url(#dg)"/><path d="M630 291 L573 134" fill="none" stroke="#7d8bbf" stroke-width="1.6" marker-end="url(#dg)"/><path d="M660 291 L721 134" fill="none" stroke="#7d8bbf" stroke-width="1.6" marker-end="url(#dg)"/><rect x="15" y="85" width="155" height="70" rx="9" fill="rgba(10,26,107,.55)" stroke="rgba(130,165,255,.45)" stroke-width="1.3"/><text x="92.5" y="118" text-anchor="middle" fill="#fff" font-size="13" font-weight="600">Prenes.ai support</text><text x="92.5" y="134" text-anchor="middle" fill="#9fb0e0" font-size="10.5">approved · logged access</text><path d="M170 120 L206 100" fill="none" stroke="#7d8bbf" stroke-width="1.6" stroke-dasharray="6 5" marker-end="url(#dg)"/><rect x="840" y="170" width="145" height="70" rx="9" fill="rgba(62,224,161,.10)" stroke="rgba(62,224,161,.6)" stroke-width="1.3"/><text x="912.5" y="195" text-anchor="middle" fill="#fff" font-size="13" font-weight="600">Local node</text><text x="912.5" y="212" text-anchor="middle" fill="#9fb0e0" font-size="10.5">in-country data,</text><text x="912.5" y="227" text-anchor="middle" fill="#9fb0e0" font-size="10.5">when law requires</text><path d="M836 190 L640 134" fill="none" stroke="#25c4f2" stroke-width="1.6" stroke-dasharray="6 5" marker-end="url(#da)"/></g></svg></div><p class="dgm-cap rv">Tenant isolation, partner visibility and in-country nodes.</p>
   </div>
 </section>
 
@@ -1026,7 +1032,7 @@ form.qf{background:#000;border:1px solid #1a2148;border-radius:14px;padding:40px
     </div>
     <h3 class="rv" style="text-align:center;font-family:Inter;font-weight:600;font-size:12px;letter-spacing:.16em;text-transform:uppercase;color:var(--faint);margin-top:80px">How we size capacity</h3>
     <div class="model model3" style="margin-top:24px">
-      <div class="card rv"><div class="n">01</div><h3>Endpoints &amp; servers</h3><p>Drives agents, licenses and EDR capacity.</p></div>
+      <div class="card rv"><div class="n">01</div><h3>Endpoints &amp; servers</h3><p>Drives log volume and licenses.</p></div>
       <div class="card rv"><div class="n">02</div><h3>Log volume</h3><p>Estimated from devices and events per second — drives storage and analysis capacity.</p></div>
       <div class="card rv"><div class="n">03</div><h3>Bandwidth</h3><p>Real link speeds — drive TAP and Packet Broker models.</p></div>
     </div>
@@ -1068,14 +1074,14 @@ form.qf{background:#000;border:1px solid #1a2148;border-radius:14px;padding:40px
 <footer>
   <div class="wrap">
     <div class="f-top">
-      <div class="f-col"><h4>Products &amp; Services</h4><ul><li><a href="prenes-products.html">Security Platform</a></li><li><a href="prenes-hardware.html">Hardware</a></li><li><a href="prenes-service-b.html">Managed Detection &amp; Response</a></li><li><a href="prenes-service-a.html">Exposure &amp; Compliance</a></li><li><a href="prenes-services.html#professional">Professional Services</a></li></ul></div>
+      <div class="f-col"><h4>Products &amp; Services</h4><ul><li><a href="prenes-products.html#software">AI SOC SecOps Predict Platform</a></li><li><a href="prenes-ai-scan-fix.html">AI Scan &amp; Fix Code</a></li><li><a href="prenes-hardware.html">Hardware</a></li><li><a href="prenes-service-b.html">Managed Detection &amp; Response</a></li><li><a href="prenes-packages.html">Subscription Tiers</a></li><li><a href="prenes-services.html#ir">Incident Response</a></li></ul></div>
       <div class="f-col"><h4>Company</h4><ul><li><a href="prenes-about.html">About us</a></li><li><a href="prenes-partners.html">Partner Program</a></li><li><a href="prenes-solution-platform.html#trust">Trust &amp; Security</a></li><li><a href="prenes-about.html#careers">Careers</a></li><li><a href="prenes-about.html#contact">Contact</a></li></ul></div>
       <div class="f-col"><h4>Solutions &amp; Resources</h4>
         <ul style="display:grid;grid-template-columns:1fr 1fr;gap:9px 30px">
           <li><a href="prenes-solution-banking.html">Banking</a></li><li><a href="prenes-resources.html">Threat Research</a></li>
           <li><a href="prenes-solution-insurance.html">Insurance</a></li><li><a href="prenes-resources.html?cat=Compliance">Compliance Guides</a></li>
           <li><a href="prenes-solution-securities.html">Capital Markets</a></li><li><a href="prenes-solution-platform.html">Platform</a></li>
-          <li><a href="prenes-solution-fintech.html">Fintech</a></li><li><a href="prenes-hardware.html#datasheets">Datasheets</a></li>
+          <li><a href="prenes-solution-fintech.html">Fintech</a></li><li><a href="prenes-datasheets.html">Datasheets</a></li>
           <li><a href="prenes-solution-lenders.html">Credit Institutions</a></li>
         </ul></div>
     </div>

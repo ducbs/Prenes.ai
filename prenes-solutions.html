@@ -657,18 +657,21 @@ section[id]{scroll-margin-top:130px}
       <a href="prenes-home.html">Home</a>
       <div class="dd">
         <a href="prenes-products.html">Products<span class="caret">▾</span></a>
-        <div class="dd-menu"><a href="prenes-products.html#software">Security Platform Software<small>SIEM with AI analytics, multi-tenant, partner toolkit</small></a><a href="prenes-hardware.html">Hardware<small>TAP, Packet Broker, Sensor Platform, AI servers</small></a><a href="prenes-hardware.html#datasheets">Datasheets<small>TAP · Packet Broker · Sensor Platform</small></a></div>
+        <div class="dd-menu"><a href="prenes-products.html#software">AI SOC SecOps Predict Platform<small>Predictive, generative and agentic SecOps</small></a><a href="prenes-ai-scan-fix.html">AI Scan &amp; Fix Code<small>Find, prove, fix and re-test code flaws with AI</small></a><a href="prenes-hardware.html">Network Hardware<small>TAP, Packet Broker, Sensor Platform</small></a><a href="prenes-hardware.html#ai">AI Servers<small>On-premises GPU servers for AI workloads</small></a></div>
       </div>
       <div class="dd">
         <a href="prenes-services.html">Services<span class="caret">▾</span></a>
-        <div class="dd-menu"><a href="prenes-service-b.html">Managed Detection &amp; Response<small>24/7 monitoring and response by certified partners</small></a><a href="prenes-service-a.html">Exposure &amp; Compliance<small>Assets, vulnerabilities, configuration, reports</small></a><a href="prenes-packages.html">Subscription Tiers<small>Essentials · Professional · Enterprise</small></a><a href="prenes-services.html#professional">Professional Services<small>Assessment, pentest, SOC advisory, training</small></a></div>
+        <div class="dd-menu"><a href="prenes-service-b.html">Managed Detection &amp; Response<small>24/7 monitoring and response by certified partners</small></a><a href="prenes-services.html#hunting">Threat Hunting<small>Proactive hunts for finance threats</small></a><a href="prenes-services.html#ir">Incident Readiness &amp; Response<small>Retainer, DFIR, emergency response, tabletops</small></a><a href="prenes-services.html#professional">Assessments &amp; Advisory<small>Compromise assessment, app security, pentest</small></a><a href="prenes-packages.html">Subscription Tiers<small>Essentials · Professional · Enterprise</small></a></div>
       </div>
       <div class="dd">
         <a href="prenes-solutions.html" class="on">Solutions<span class="caret">▾</span></a>
         <div class="dd-menu"><a href="prenes-solution-banking.html">Banking<small>Core banking, SWIFT, cards, digital channels</small></a><a href="prenes-solution-insurance.html">Insurance<small>Policyholder data, agents, legacy systems</small></a><a href="prenes-solution-securities.html">Capital Markets<small>Trading, back office, investor portals</small></a><a href="prenes-solution-fintech.html">Fintech &amp; E-wallets<small>Cloud-native, API-first</small></a><a href="prenes-solution-lenders.html">Credit Institutions<small>Lenders and credit unions</small></a><a href="prenes-solution-platform.html">Platform &amp; Architecture<small>How data flows, hosting, trust</small></a></div>
       </div>
       <a href="prenes-partners.html">Partners</a>
-      <a href="prenes-resources.html">Resources</a>
+      <div class="dd">
+        <a href="prenes-resources.html">Resources<span class="caret">▾</span></a>
+        <div class="dd-menu"><a href="prenes-resources.html">Threat Research<small>Briefs, reports and compliance guides</small></a><a href="prenes-datasheets.html">Datasheets<small>Platform, AI Scan &amp; Fix Code and hardware</small></a></div>
+      </div>
       <a href="prenes-about.html">About us</a>
     </nav>
     <div class="nav-r">
@@ -806,9 +809,9 @@ section[id]{scroll-margin-top:130px}
       </div>
     </div>
     <div class="threats">
-      <div class="card thr rv"><span class="t">Threat</span><h3>Account takeover &amp; mobile banking fraud</h3><p>Phishing and look-alike pages used to hijack customer and staff sessions.</p><div class="ans"><b>Prenes.ai</b>External attack surface monitoring and alerts on anomalous logins, for partner analysts.</div></div>
-      <div class="card thr rv"><span class="t">Threat</span><h3>Ransomware on core and branch networks</h3><p>Intrusion through a branch PC, then movement toward servers and backups.</p><div class="ans"><b>Prenes.ai</b>TAP and sensors in the core zone, EDR and SIEM detect credential theft and lateral movement.</div></div>
-      <div class="card thr rv"><span class="t">Threat</span><h3>Fraudulent payment messages</h3><p>Compromised SWIFT operator stations used to send forged payments.</p><div class="ans"><b>Prenes.ai</b>EDR on SWIFT stations and traffic monitoring of the payment zone.</div></div>
+      <div class="card thr rv"><span class="t">Threat</span><h3>Account takeover &amp; mobile banking fraud</h3><p>Phishing and look-alike pages used to hijack customer and staff sessions.</p><div class="ans"><b>Prenes.ai</b>AI analytics on login behavior, with alerts for partner analysts.</div></div>
+      <div class="card thr rv"><span class="t">Threat</span><h3>Ransomware on core and branch networks</h3><p>Intrusion through a branch PC, then movement toward servers and backups.</p><div class="ans"><b>Prenes.ai</b>TAP and sensors in the core zone and AI SOC analytics detect credential theft and lateral movement.</div></div>
+      <div class="card thr rv"><span class="t">Threat</span><h3>Fraudulent payment messages</h3><p>Compromised SWIFT operator stations used to send forged payments.</p><div class="ans"><b>Prenes.ai</b>Log monitoring of SWIFT stations and traffic monitoring of the payment zone.</div></div>
     </div>
     <div class="rec-pkg rv"><span>Banks usually choose <b>Professional</b> or <b>Enterprise</b>.</span><a href="prenes-packages.html#tiers" class="more">See packages <span>↗</span></a></div>
     <a href="prenes-solution-banking.html" class="btn btn-dark rv" style="margin-top:16px">View full Banking page ↗</a>
@@ -830,7 +833,7 @@ section[id]{scroll-margin-top:130px}
         <div style="padding:14px;display:grid;gap:10px">
           <div style="display:grid;grid-template-columns:repeat(3,1fr);gap:8px">
             <div class="kpi"><small>Agent devices</small><b style="font-size:18px">2,140</b></div>
-            <div class="kpi"><small>Without EDR</small><b style="font-size:18px;color:var(--warn)">312</b></div>
+            <div class="kpi"><small>Without agents</small><b style="font-size:18px;color:var(--warn)">312</b></div>
             <div class="kpi"><small>Phish reported</small><b style="font-size:18px">48</b></div>
           </div>
           <div class="rows">
@@ -843,8 +846,8 @@ section[id]{scroll-margin-top:130px}
     </div>
     <div class="threats">
       <div class="card thr rv"><span class="t">Threat</span><h3>Phishing of agents and partners</h3><p>Agents with access to customer data are widely distributed targets.</p><div class="ans"><b>Prenes.ai</b>Identity monitoring and impossible-travel alerts with recommended account actions.</div></div>
-      <div class="card thr rv"><span class="t">Threat</span><h3>Portal access-control flaws</h3><p>Claims and sales portals exposing documents to the wrong users.</p><div class="ans"><b>Prenes.ai</b>Web application scanning, with penetration testing as a professional service.</div></div>
-      <div class="card thr rv"><span class="t">Threat</span><h3>Legacy systems without coverage</h3><p>Policy platforms that cannot run modern security agents.</p><div class="ans"><b>Prenes.ai</b>Configuration assessment and log-based monitoring.</div></div>
+      <div class="card thr rv"><span class="t">Threat</span><h3>Portal access-control flaws</h3><p>Claims and sales portals exposing documents to the wrong users.</p><div class="ans"><b>Prenes.ai</b>Application and WAF log monitoring, with penetration testing as a professional service.</div></div>
+      <div class="card thr rv"><span class="t">Threat</span><h3>Legacy systems without coverage</h3><p>Policy platforms that cannot run modern security agents.</p><div class="ans"><b>Prenes.ai</b>Log-based monitoring and network data from TAP and sensors.</div></div>
     </div>
     <div class="rec-pkg rv"><span>Insurers usually choose <b>Professional</b>.</span><a href="prenes-packages.html#tiers" class="more">See packages <span>↗</span></a></div>
     <a href="prenes-solution-insurance.html" class="btn btn-dark rv" style="margin-top:16px">View full Insurance page ↗</a>
@@ -911,8 +914,8 @@ section[id]{scroll-margin-top:130px}
       </div>
     </div>
     <div class="threats">
-      <div class="card thr rv"><span class="t">Threat</span><h3>API abuse &amp; broken authorization</h3><p>Attackers enumerate IDs and abuse transfer endpoints.</p><div class="ans"><b>Prenes.ai</b>API scanning and application log monitoring.</div></div>
-      <div class="card thr rv"><span class="t">Threat</span><h3>Cloud misconfiguration</h3><p>Public storage, open security groups and over-privileged accounts.</p><div class="ans"><b>Prenes.ai</b>Cloud posture and cloud log integration.</div></div>
+      <div class="card thr rv"><span class="t">Threat</span><h3>API abuse &amp; broken authorization</h3><p>Attackers enumerate IDs and abuse transfer endpoints.</p><div class="ans"><b>Prenes.ai</b>API gateway and application log monitoring.</div></div>
+      <div class="card thr rv"><span class="t">Threat</span><h3>Cloud account compromise</h3><p>Public storage, open security groups and over-privileged accounts.</p><div class="ans"><b>Prenes.ai</b>Cloud audit log integration and AI behavior analytics.</div></div>
       <div class="card thr rv"><span class="t">Threat</span><h3>Credential stuffing</h3><p>Automated attacks on login and OTP flows.</p><div class="ans"><b>Prenes.ai</b>AI behavior analytics on login and OTP flows.</div></div>
     </div>
     <div class="rec-pkg rv"><span>Fintechs usually start with <b>Essentials</b> and move to <b>Professional</b> as they scale.</span><a href="prenes-packages.html#tiers" class="more">See packages <span>↗</span></a></div>
@@ -939,7 +942,7 @@ section[id]{scroll-margin-top:130px}
             <div class="kpi"><small>Alerts this month</small><b style="font-size:18px">3</b></div>
           </div>
           <div class="rows">
-            <div class="row"><span class="pill p-c">FIX</span>Patch the file server — exploited vulnerability<em>this week</em></div>
+            <div class="row"><span class="pill p-c">FIX</span>Investigate suspicious logins on the file server<em>this week</em></div>
             <div class="row"><span class="pill p-h">FIX</span>Close remote desktop exposed to internet<em>this week</em></div>
             <div class="row"><span class="pill p-l">OK</span>Backups checked, firewall logs flowing<em>done</em></div>
           </div>
@@ -948,7 +951,7 @@ section[id]{scroll-margin-top:130px}
     </div>
     <div class="threats">
       <div class="card thr rv"><span class="t">Threat</span><h3>Ransomware via phishing</h3><p>One click on an email attachment can stop the business.</p><div class="ans"><b>Prenes.ai</b>Log monitoring with alerts and plain-language recommendations.</div></div>
-      <div class="card thr rv"><span class="t">Threat</span><h3>Unpatched servers &amp; devices</h3><p>Old software and exposed services nobody is tracking.</p><div class="ans"><b>Prenes.ai</b>Vulnerability management and a short, prioritized fix list.</div></div>
+      <div class="card thr rv"><span class="t">Threat</span><h3>Unpatched servers &amp; devices</h3><p>Old software and exposed services nobody is tracking.</p><div class="ans"><b>Prenes.ai</b>Server log monitoring and alerts on exploitation attempts.</div></div>
       <div class="card thr rv"><span class="t">Threat</span><h3>No one watching the logs</h3><p>Warning signs go unnoticed for weeks.</p><div class="ans"><b>Prenes.ai</b>Central log monitoring by your partner — 24/7 in Professional.</div></div>
     </div>
     <div class="rec-pkg rv"><span>Credit institutions usually choose <b>Essentials</b> or <b>Professional</b>.</span><a href="prenes-packages.html#tiers" class="more">See packages <span>↗</span></a></div>
@@ -965,8 +968,8 @@ section[id]{scroll-margin-top:130px}
       <table class="cmp mx">
         <thead><tr><th style="width:26%">Framework</th><th style="width:32%">Applies to</th><th>How Prenes.ai supports it</th></tr></thead>
         <tbody>
-          <tr><td>PCI DSS v4.0<br><span class="m" style="font-size:12px">Card data security</span></td><td><div class="dots"><span class="on">Banking</span><span>Insurance</span><span>Capital Mkts</span><span class="on">Fintech</span><span class="on">Credit Inst.</span></div></td><td class="m">Log monitoring of cardholder-data access and periodic vulnerability scanning.</td></tr>
-          <tr><td>SWIFT CSP<br><span class="m" style="font-size:12px">Customer Security Programme</span></td><td><div class="dots"><span class="on">Banking</span><span>Insurance</span><span>Capital Mkts</span><span>Fintech</span><span>Credit Inst.</span></div></td><td class="m">Secure-zone monitoring, EDR on operator stations, anomaly detection.</td></tr>
+          <tr><td>PCI DSS v4.0<br><span class="m" style="font-size:12px">Card data security</span></td><td><div class="dots"><span class="on">Banking</span><span>Insurance</span><span>Capital Mkts</span><span class="on">Fintech</span><span class="on">Credit Inst.</span></div></td><td class="m">Log monitoring and daily review of cardholder-data access.</td></tr>
+          <tr><td>SWIFT CSP<br><span class="m" style="font-size:12px">Customer Security Programme</span></td><td><div class="dots"><span class="on">Banking</span><span>Insurance</span><span>Capital Mkts</span><span>Fintech</span><span>Credit Inst.</span></div></td><td class="m">Secure-zone monitoring, operator-station logs, anomaly detection.</td></tr>
           <tr><td>ISO/IEC 27001 · SOC 2<br><span class="m" style="font-size:12px">Security management and assurance</span></td><td><div class="dots"><span class="on">Banking</span><span class="on">Insurance</span><span class="on">Capital Mkts</span><span class="on">Fintech</span><span class="on">Credit Inst.</span></div></td><td class="m">Evidence of operational controls and continuous monitoring.</td></tr>
           <tr><td>NIST CSF 2.0<br><span class="m" style="font-size:12px">Identify · Protect · Detect · Respond · Recover</span></td><td><div class="dots"><span class="on">Banking</span><span class="on">Insurance</span><span class="on">Capital Mkts</span><span class="on">Fintech</span><span class="on">Credit Inst.</span></div></td><td class="m">Reference model for detection, response and recovery.</td></tr>
           <tr><td>Regulator tech-risk rules<br><span class="m" style="font-size:12px">National banking and monetary authorities</span></td><td><div class="dots"><span class="on">Banking</span><span>Insurance</span><span class="on">Capital Mkts</span><span class="on">Fintech</span><span class="on">Credit Inst.</span></div></td><td class="m">Monitoring, incident reporting and log retention — confirmed per country with your partner.</td></tr>
@@ -993,12 +996,12 @@ section[id]{scroll-margin-top:130px}
       <button class="tab" data-f="smb">Credit Institutions</button>
     </div>
     <div class="ucs">
-      <div class="card uc rv" data-i="bank"><span class="tag">Banking</span><h3>Core banking intrusion</h3><p>Unauthorized access and configuration changes around core banking.</p><div class="flow2"><div><em>Detect</em>TAP and sensors in the core zone, SIEM with admin logs</div><div><em>Partner</em>Partner isolates the server and locks the account, with bank approval</div><div><em>Outcome</em>Executive report to management</div></div></div>
-      <div class="card uc rv" data-i="bank"><span class="tag">Banking</span><h3>SWIFT and interbank payments</h3><p>Forged payment messages from an infected operator station.</p><div class="flow2"><div><em>Detect</em>EDR on SWIFT stations, payment-zone traffic monitoring</div><div><em>Partner</em>Partner flags the suspicious order for verification</div><div><em>Outcome</em>Operations confirms before release</div></div></div>
+      <div class="card uc rv" data-i="bank"><span class="tag">Banking</span><h3>Core banking intrusion</h3><p>Unauthorized access and configuration changes around core banking.</p><div class="flow2"><div><em>Detect</em>TAP and sensors in the core zone, AI SOC analytics on admin logs</div><div><em>Partner</em>Partner isolates the server and locks the account, with bank approval</div><div><em>Outcome</em>Executive report to management</div></div></div>
+      <div class="card uc rv" data-i="bank"><span class="tag">Banking</span><h3>SWIFT and interbank payments</h3><p>Forged payment messages from an infected operator station.</p><div class="flow2"><div><em>Detect</em>SWIFT station logs, payment-zone traffic monitoring</div><div><em>Partner</em>Partner flags the suspicious order for verification</div><div><em>Outcome</em>Operations confirms before release</div></div></div>
       <div class="card uc rv" data-i="fin"><span class="tag">Fintech</span><h3>Mobile account takeover</h3><p>Credential stuffing and API abuse on a mobile app.</p><div class="flow2"><div><em>Detect</em>Application and WAF logs, AI behavior analytics</div><div><em>Partner</em>Partner coordinates with the fraud team; sessions locked</div><div><em>Outcome</em>Step-up authentication enforced</div></div></div>
-      <div class="card uc rv" data-i="smb"><span class="tag">Credit Institutions</span><h3>Card data exposure</h3><p>Wrong permissions on the cardholder database.</p><div class="flow2"><div><em>Detect</em>Database access monitoring and periodic scanning</div><div><em>Partner</em>Partner investigates and recommends revoking access</div><div><em>Outcome</em>Evidence supports the PCI DSS report</div></div></div>
+      <div class="card uc rv" data-i="smb"><span class="tag">Credit Institutions</span><h3>Card data exposure</h3><p>Wrong permissions on the cardholder database.</p><div class="flow2"><div><em>Detect</em>Database access monitoring and log review</div><div><em>Partner</em>Partner investigates and recommends revoking access</div><div><em>Outcome</em>Evidence supports the PCI DSS report</div></div></div>
       <div class="card uc rv" data-i="ins"><span class="tag">Insurance</span><h3>Insider data copy</h3><p>An employee copies customer records before leaving.</p><div class="flow2"><div><em>Detect</em>User behavior analytics and data-export monitoring</div><div><em>Partner</em>Partner gathers evidence for HR and compliance</div><div><em>Outcome</em>Access removed, case documented</div></div></div>
-      <div class="card uc rv" data-i="sec"><span class="tag">Capital Markets</span><h3>Ransomware on servers</h3><p>Mass encryption starting on a back-office server.</p><div class="flow2"><div><em>Detect</em>EDR mass-encryption behavior and network monitoring</div><div><em>Partner</em>Partner isolates endpoints, with customer approval</div><div><em>Outcome</em>Restore from backup and incident review</div></div></div>
+      <div class="card uc rv" data-i="sec"><span class="tag">Capital Markets</span><h3>Ransomware on servers</h3><p>Mass encryption starting on a back-office server.</p><div class="flow2"><div><em>Detect</em>Mass-encryption behavior in server logs and network monitoring</div><div><em>Partner</em>Partner isolates affected servers, with customer approval</div><div><em>Outcome</em>Restore from backup and incident review</div></div></div>
     </div>
   </div>
 </section>
@@ -1018,14 +1021,14 @@ section[id]{scroll-margin-top:130px}
 <footer>
   <div class="wrap">
     <div class="f-top">
-      <div class="f-col"><h4>Products &amp; Services</h4><ul><li><a href="prenes-products.html">Security Platform</a></li><li><a href="prenes-hardware.html">Hardware</a></li><li><a href="prenes-service-b.html">Managed Detection &amp; Response</a></li><li><a href="prenes-service-a.html">Exposure &amp; Compliance</a></li><li><a href="prenes-services.html#professional">Professional Services</a></li></ul></div>
+      <div class="f-col"><h4>Products &amp; Services</h4><ul><li><a href="prenes-products.html#software">AI SOC SecOps Predict Platform</a></li><li><a href="prenes-ai-scan-fix.html">AI Scan &amp; Fix Code</a></li><li><a href="prenes-hardware.html">Hardware</a></li><li><a href="prenes-service-b.html">Managed Detection &amp; Response</a></li><li><a href="prenes-packages.html">Subscription Tiers</a></li><li><a href="prenes-services.html#ir">Incident Response</a></li></ul></div>
       <div class="f-col"><h4>Company</h4><ul><li><a href="prenes-about.html">About us</a></li><li><a href="prenes-partners.html">Partner Program</a></li><li><a href="prenes-solution-platform.html#trust">Trust &amp; Security</a></li><li><a href="prenes-about.html#careers">Careers</a></li><li><a href="prenes-about.html#contact">Contact</a></li></ul></div>
       <div class="f-col"><h4>Solutions &amp; Resources</h4>
         <ul style="display:grid;grid-template-columns:1fr 1fr;gap:9px 30px">
           <li><a href="prenes-solution-banking.html">Banking</a></li><li><a href="prenes-resources.html">Threat Research</a></li>
           <li><a href="prenes-solution-insurance.html">Insurance</a></li><li><a href="prenes-resources.html?cat=Compliance">Compliance Guides</a></li>
           <li><a href="prenes-solution-securities.html">Capital Markets</a></li><li><a href="prenes-solution-platform.html">Platform</a></li>
-          <li><a href="prenes-solution-fintech.html">Fintech</a></li><li><a href="prenes-hardware.html#datasheets">Datasheets</a></li>
+          <li><a href="prenes-solution-fintech.html">Fintech</a></li><li><a href="prenes-datasheets.html">Datasheets</a></li>
           <li><a href="prenes-solution-lenders.html">Credit Institutions</a></li>
         </ul></div>
     </div>

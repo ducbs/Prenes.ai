@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Services — Prenes.ai</title>
-<meta name="description" content="Managed detection and response, exposure and compliance management, subscription tiers and professional services, delivered by certified Prenes.ai partners.">
+<meta name="description" content="Managed detection and response, threat hunting, incident readiness and response, compromise assessments and advisory, delivered by certified Prenes.ai partners.">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Sora:wght@200;300;400;600&family=Inter:wght@300;400;500;600&display=swap" rel="stylesheet">
@@ -766,6 +766,11 @@ form.qf{background:#000;border:1px solid #1a2148;border-radius:14px;padding:40px
 #lineA .pkg ul,#lineB .pkg ul{margin-top:18px}
 .cmp-note .more{margin-left:8px}
 
+
+#readiness .addons{grid-template-columns:repeat(2,minmax(0,1fr))}@media(max-width:900px){#readiness .addons{grid-template-columns:minmax(0,1fr)}}
+
+.dgm{padding:24px;margin-top:40px;transform:none;overflow-x:auto}.dgm svg{display:block;width:100%;height:auto;min-width:720px}.dgm-cap{font-size:12.5px;color:var(--muted);text-align:center;margin-top:14px}
+@media print{.dgm{background:#061247!important;overflow:visible}.dgm svg{min-width:0}}
 </style>
 </head>
 <body>
@@ -779,18 +784,21 @@ form.qf{background:#000;border:1px solid #1a2148;border-radius:14px;padding:40px
       <a href="prenes-home.html">Home</a>
       <div class="dd">
         <a href="prenes-products.html">Products<span class="caret">▾</span></a>
-        <div class="dd-menu"><a href="prenes-products.html#software">Security Platform Software<small>SIEM with AI analytics, multi-tenant, partner toolkit</small></a><a href="prenes-hardware.html">Hardware<small>TAP, Packet Broker, Sensor Platform, AI servers</small></a><a href="prenes-hardware.html#datasheets">Datasheets<small>TAP · Packet Broker · Sensor Platform</small></a></div>
+        <div class="dd-menu"><a href="prenes-products.html#software">AI SOC SecOps Predict Platform<small>Predictive, generative and agentic SecOps</small></a><a href="prenes-ai-scan-fix.html">AI Scan &amp; Fix Code<small>Find, prove, fix and re-test code flaws with AI</small></a><a href="prenes-hardware.html">Network Hardware<small>TAP, Packet Broker, Sensor Platform</small></a><a href="prenes-hardware.html#ai">AI Servers<small>On-premises GPU servers for AI workloads</small></a></div>
       </div>
       <div class="dd">
         <a href="prenes-services.html" class="on">Services<span class="caret">▾</span></a>
-        <div class="dd-menu"><a href="prenes-service-b.html">Managed Detection &amp; Response<small>24/7 monitoring and response by certified partners</small></a><a href="prenes-service-a.html">Exposure &amp; Compliance<small>Assets, vulnerabilities, configuration, reports</small></a><a href="prenes-packages.html">Subscription Tiers<small>Essentials · Professional · Enterprise</small></a><a href="prenes-services.html#professional">Professional Services<small>Assessment, pentest, SOC advisory, training</small></a></div>
+        <div class="dd-menu"><a href="prenes-service-b.html">Managed Detection &amp; Response<small>24/7 monitoring and response by certified partners</small></a><a href="prenes-services.html#hunting">Threat Hunting<small>Proactive hunts for finance threats</small></a><a href="prenes-services.html#ir">Incident Readiness &amp; Response<small>Retainer, DFIR, emergency response, tabletops</small></a><a href="prenes-services.html#professional">Assessments &amp; Advisory<small>Compromise assessment, app security, pentest</small></a><a href="prenes-packages.html">Subscription Tiers<small>Essentials · Professional · Enterprise</small></a></div>
       </div>
       <div class="dd">
         <a href="prenes-solutions.html">Solutions<span class="caret">▾</span></a>
         <div class="dd-menu"><a href="prenes-solution-banking.html">Banking<small>Core banking, SWIFT, cards, digital channels</small></a><a href="prenes-solution-insurance.html">Insurance<small>Policyholder data, agents, legacy systems</small></a><a href="prenes-solution-securities.html">Capital Markets<small>Trading, back office, investor portals</small></a><a href="prenes-solution-fintech.html">Fintech &amp; E-wallets<small>Cloud-native, API-first</small></a><a href="prenes-solution-lenders.html">Credit Institutions<small>Lenders and credit unions</small></a><a href="prenes-solution-platform.html">Platform &amp; Architecture<small>How data flows, hosting, trust</small></a></div>
       </div>
       <a href="prenes-partners.html">Partners</a>
-      <a href="prenes-resources.html">Resources</a>
+      <div class="dd">
+        <a href="prenes-resources.html">Resources<span class="caret">▾</span></a>
+        <div class="dd-menu"><a href="prenes-resources.html">Threat Research<small>Briefs, reports and compliance guides</small></a><a href="prenes-datasheets.html">Datasheets<small>Platform, AI Scan &amp; Fix Code and hardware</small></a></div>
+      </div>
       <a href="prenes-about.html">About us</a>
     </nav>
     <div class="nav-r">
@@ -807,15 +815,15 @@ form.qf{background:#000;border:1px solid #1a2148;border-radius:14px;padding:40px
     <div class="p-hero-in">
       <div>
         <h1 class="rv"><small>Services</small>Security Services, Delivered by Certified Partners</h1>
-        <p class="lead rv">Managed detection and response, exposure and compliance management, and professional services — run on the Prenes.ai platform by MSSP partners in your market, to the Prenes.ai service standard.</p>
+        <p class="lead rv">Managed detection and response, threat hunting, incident readiness and response, and assessments — delivered by certified partners on the Prenes.ai platform, with Prenes.ai experts behind them.</p>
         <ul class="ticks rv">
           <li>24/7 monitoring and response by certified partners</li>
           <li>One contract and one SLA with your local partner</li>
           <li>Vendor tier-3 support behind every service</li>
         </ul>
         <div class="ctas rv">
-          <a href="#managed" class="btn btn-light">Managed services ↓</a>
-          <a href="#professional" class="btn btn-dark">Professional services</a>
+          <a href="#catalog" class="btn btn-light">Service catalog ↓</a>
+          <a href="#ir" class="btn btn-dark">Incident response</a>
         </div>
       </div>
       <div class="card drivers rv" style="transform:none">
@@ -831,66 +839,137 @@ form.qf{background:#000;border:1px solid #1a2148;border-radius:14px;padding:40px
 
 <nav class="subnav" aria-label="Section navigation">
   <div class="wrap">
-    <a href="#managed" class="on">Managed services</a>
-    <a href="#tiers">Subscription tiers</a>
-    <a href="#delivery">How it is delivered</a>
-    <a href="#professional">Professional services</a>
-    <a href="#training">Training</a>
+    <a href="#catalog" class="on">Catalog</a><a href="#mdr">MDR</a><a href="#hunting">Threat hunting</a><a href="#ir">Incident response</a><a href="#readiness">Readiness</a><a href="#professional">Assessments</a><a href="#success">Onboarding &amp; TAM</a><a href="#delivery">Delivery</a>
   </div>
 </nav>
-<!-- ================= MANAGED ================= -->
-<section class="sec glow-bg" id="managed">
+<!-- ================= CATALOG ================= -->
+<section class="sec glow-bg" id="catalog">
   <div class="wrap">
-    <h2 class="h-sec rv">Managed<span>Services</span></h2>
-    <p class="sub rv">Continuous services, run by your partner on the Prenes.ai platform.</p>
+    <h2 class="h-sec rv">Service<span>Catalog</span></h2>
+    <p class="sub rv">Continuous services, on-demand expertise and readiness — combined around your subscription.</p>
     <div class="pkgs">
       <div class="card pkg feat rv">
-        <span class="eyebrow">Managed service</span><h3>Managed Detection &amp; Response</h3>
-        <p class="for">24/7 monitoring, investigation and response.</p>
+        <span class="eyebrow">Continuous</span><h3>Managed Detection &amp; Response</h3>
+        <p class="for">24/7 detection, investigation and response, with threat hunting.</p>
         <div class="best">Professional · Enterprise</div>
-        <ul><li><svg viewBox="0 0 14 14"><path d="M2 7l3 3 7-7" fill="none" stroke="currentColor" stroke-width="1.6"/></svg>SIEM + AI analytics and EDR</li><li><svg viewBox="0 0 14 14"><path d="M2 7l3 3 7-7" fill="none" stroke="currentColor" stroke-width="1.6"/></svg>Partner SOC around the clock</li><li><svg viewBox="0 0 14 14"><path d="M2 7l3 3 7-7" fill="none" stroke="currentColor" stroke-width="1.6"/></svg>Containment with your approval</li><li><svg viewBox="0 0 14 14"><path d="M2 7l3 3 7-7" fill="none" stroke="currentColor" stroke-width="1.6"/></svg>MDR optional or included</li></ul>
-        <a href="prenes-service-b.html" class="btn btn-light">Explore MDR ↗</a>
+        <ul><li><svg viewBox="0 0 14 14"><path d="M2 7l3 3 7-7" fill="none" stroke="currentColor" stroke-width="1.6"/></svg>24/7 monitoring and alert triage</li><li><svg viewBox="0 0 14 14"><path d="M2 7l3 3 7-7" fill="none" stroke="currentColor" stroke-width="1.6"/></svg>Investigation and containment with your approval</li><li><svg viewBox="0 0 14 14"><path d="M2 7l3 3 7-7" fill="none" stroke="currentColor" stroke-width="1.6"/></svg>Continuous threat hunting</li><li><svg viewBox="0 0 14 14"><path d="M2 7l3 3 7-7" fill="none" stroke="currentColor" stroke-width="1.6"/></svg>Named threat advisor (Enterprise)</li></ul>
+        <a href="#mdr" class="btn btn-light">Explore MDR ↓</a>
       </div>
 
       <div class="card pkg rv">
-        <span class="eyebrow">Managed service</span><h3>Exposure &amp; Compliance</h3>
-        <p class="for">Continuous asset, vulnerability and configuration visibility.</p>
-        <div class="best">Professional · Enterprise</div>
-        <ul><li><svg viewBox="0 0 14 14"><path d="M2 7l3 3 7-7" fill="none" stroke="currentColor" stroke-width="1.6"/></svg>Asset inventory and attack surface</li><li><svg viewBox="0 0 14 14"><path d="M2 7l3 3 7-7" fill="none" stroke="currentColor" stroke-width="1.6"/></svg>Risk-based vulnerability management</li><li><svg viewBox="0 0 14 14"><path d="M2 7l3 3 7-7" fill="none" stroke="currentColor" stroke-width="1.6"/></svg>Configuration compliance</li><li><svg viewBox="0 0 14 14"><path d="M2 7l3 3 7-7" fill="none" stroke="currentColor" stroke-width="1.6"/></svg>Framework reports for auditors</li></ul>
-        <a href="prenes-service-a.html" class="btn btn-dark">Explore Exposure ↗</a>
+        <span class="eyebrow">On demand</span><h3>Incident Readiness &amp; Response</h3>
+        <p class="for">Expert help before, during and after a breach.</p>
+        <div class="best">Retainer or emergency</div>
+        <ul><li><svg viewBox="0 0 14 14"><path d="M2 7l3 3 7-7" fill="none" stroke="currentColor" stroke-width="1.6"/></svg>Retainer: a renewable pool of expert hours</li><li><svg viewBox="0 0 14 14"><path d="M2 7l3 3 7-7" fill="none" stroke="currentColor" stroke-width="1.6"/></svg>Digital forensics and incident response</li><li><svg viewBox="0 0 14 14"><path d="M2 7l3 3 7-7" fill="none" stroke="currentColor" stroke-width="1.6"/></svg>Emergency response without a retainer</li><li><svg viewBox="0 0 14 14"><path d="M2 7l3 3 7-7" fill="none" stroke="currentColor" stroke-width="1.6"/></svg>Executive and compliance reporting</li></ul>
+        <a href="#ir" class="btn btn-dark">Explore IR ↓</a>
       </div>
 
       <div class="card pkg rv">
-        <span class="eyebrow">Subscriptions</span><h3>Subscription Tiers</h3>
-        <p class="for">Three tiers combining platform, hardware and service.</p>
-        <div class="best">Essentials · Professional · Enterprise</div>
-        <ul><li><svg viewBox="0 0 14 14"><path d="M2 7l3 3 7-7" fill="none" stroke="currentColor" stroke-width="1.6"/></svg>Annual subscription through your partner</li><li><svg viewBox="0 0 14 14"><path d="M2 7l3 3 7-7" fill="none" stroke="currentColor" stroke-width="1.6"/></svg>Add endpoints, log sources, bandwidth</li><li><svg viewBox="0 0 14 14"><path d="M2 7l3 3 7-7" fill="none" stroke="currentColor" stroke-width="1.6"/></svg>Hardware and AI servers quoted separately</li><li><svg viewBox="0 0 14 14"><path d="M2 7l3 3 7-7" fill="none" stroke="currentColor" stroke-width="1.6"/></svg>Sizing guide for your deployment</li></ul>
-        <a href="prenes-packages.html" class="btn btn-dark">Compare tiers ↗</a>
+        <span class="eyebrow">Project</span><h3>Assessments &amp; Advisory</h3>
+        <p class="for">Know where you stand and what to fix first.</p>
+        <div class="best">All tiers</div>
+        <ul><li><svg viewBox="0 0 14 14"><path d="M2 7l3 3 7-7" fill="none" stroke="currentColor" stroke-width="1.6"/></svg>Compromise assessment</li><li><svg viewBox="0 0 14 14"><path d="M2 7l3 3 7-7" fill="none" stroke="currentColor" stroke-width="1.6"/></svg>AI scan &amp; fix review</li><li><svg viewBox="0 0 14 14"><path d="M2 7l3 3 7-7" fill="none" stroke="currentColor" stroke-width="1.6"/></svg>Penetration testing</li><li><svg viewBox="0 0 14 14"><path d="M2 7l3 3 7-7" fill="none" stroke="currentColor" stroke-width="1.6"/></svg>Compliance assessment and SOC advisory</li></ul>
+        <a href="#professional" class="btn btn-dark">See assessments ↓</a>
       </div>
 
     </div>
   </div>
 </section>
-<!-- ================= TIERS ================= -->
-<section class="sec glow-bg" id="tiers" style="padding-top:20px">
+<!-- ================= MDR ================= -->
+<section class="sec glow-bg" id="mdr" style="padding-top:20px">
   <div class="wrap">
+    <h2 class="h-sec rv">Managed Detection<span>&amp; Response</span></h2>
+    <p class="sub rv">Three levels of managed service, operated by your certified partner on the Prenes.ai platform.</p>
     <div class="cmp-wrap rv">
       <table class="cmp pkgt">
-        <thead><tr><th style="width:30%"></th><th><b>Essentials</b></th><th class="feat"><b>Professional</b></th><th><b>Enterprise</b></th></tr></thead>
+        <thead><tr><th style="width:32%"></th><th><span class="eyebrow">Level 1</span><b>MDR</b></th><th class="feat"><span class="eyebrow">Level 2</span><b>MDR + Hunting</b></th><th><span class="eyebrow">Level 3</span><b>MDR Complete</b></th></tr></thead>
         <tbody>
-          <tr><td>Partner monitoring</td><td>Business hours</td><td class="feat">24/7</td><td>24/7, named engineer</td></tr>
-          <tr><td>EDR &amp; exposure management</td><td class="no">—</td><td class="y feat">●</td><td class="y">●</td></tr>
-          <tr><td>MDR</td><td class="no">—</td><td class="feat">Optional</td><td class="y">●</td></tr>
-          <tr><td>Compliance reports</td><td>One framework</td><td class="feat">Three frameworks</td><td>Unlimited</td></tr>
-          <tr><td>Prenes.ai tier-3 support</td><td>Email</td><td class="feat">Email, phone</td><td>Dedicated line</td></tr>
+          <tr><td>24/7 monitoring, triage and investigation</td><td class="y">●</td><td class="y feat">●</td><td class="y">●</td></tr>
+          <tr><td>Containment actions, with your approval</td><td class="y">●</td><td class="y feat">●</td><td class="y">●</td></tr>
+          <tr><td>Incident reports with root cause and recommendations</td><td class="y">●</td><td class="y feat">●</td><td class="y">●</td></tr>
+          <tr><td>Continuous threat hunting</td><td class="no">—</td><td class="y feat">●</td><td class="y">●</td></tr>
+          <tr><td>Threat intelligence for financial services</td><td>Alerts</td><td class="feat">Hunts &amp; briefings</td><td>Hunts, briefings, custom intel</td></tr>
+          <tr><td>Named threat advisor</td><td class="no">—</td><td class="no feat">—</td><td class="y">●</td></tr>
+          <tr><td>Incident response hours included</td><td class="no">—</td><td class="no feat">—</td><td>Retainer pool</td></tr>
+          <tr><td>Readiness exercise per year</td><td class="no">—</td><td class="no feat">—</td><td>Tabletop</td></tr>
+          <tr><td>Service reviews</td><td>Quarterly</td><td class="feat">Monthly</td><td>Monthly, with executives</td></tr>
         </tbody>
       </table>
     </div>
-    <p class="cmp-note"><a href="prenes-packages.html" class="more">Full tier comparison and sizing <span>↗</span></a></p>
+    <p class="cmp-note">Response and notification times are set in your contract with the partner. <a href="prenes-service-b.html" class="more">How MDR works <span>↗</span></a></p>
+    <div class="card dgm rv" style="transform:none"><svg viewBox="0 0 1000 352" role="img" aria-label="MDR flow: the platform detects, the partner SOC triages and investigates with Prenes.ai tier-3 support, the customer approves critical actions, the partner contains and reports"><defs><marker id="da" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0L10 5L0 10z" fill="#25c4f2"/></marker><marker id="dg" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0L10 5L0 10z" fill="#7d8bbf"/></marker></defs><g font-family="Inter, sans-serif"><rect x="10" y="20" width="980" height="74" rx="8" fill="rgba(91,140,255,.05)" stroke="rgba(130,165,255,.25)"/><text x="20" y="62" text-anchor="start" fill="#aeeaff" font-size="11.5" font-weight="600">Platform</text><rect x="10" y="102" width="980" height="74" rx="8" fill="rgba(91,140,255,.02)" stroke="rgba(130,165,255,.25)"/><text x="20" y="144" text-anchor="start" fill="#aeeaff" font-size="11.5" font-weight="600">Partner SOC</text><rect x="10" y="184" width="980" height="74" rx="8" fill="rgba(91,140,255,.05)" stroke="rgba(130,165,255,.25)"/><text x="20" y="226" text-anchor="start" fill="#aeeaff" font-size="11.5" font-weight="600">Customer</text><rect x="10" y="266" width="980" height="74" rx="8" fill="rgba(91,140,255,.02)" stroke="rgba(130,165,255,.25)"/><text x="20" y="308" text-anchor="start" fill="#aeeaff" font-size="11.5" font-weight="600">Prenes.ai tier-3</text><rect x="160" y="27" width="118" height="60" rx="9" fill="rgba(27,79,217,.45)" stroke="#25c4f2" stroke-width="1.3"/><text x="219.0" y="54" text-anchor="middle" fill="#fff" font-size="13" font-weight="600">Detect</text><text x="219.0" y="72" text-anchor="middle" fill="#9fb0e0" font-size="10.5">AI + predictions</text><rect x="298" y="109" width="118" height="60" rx="9" fill="#0f1c58" stroke="#25c4f2" stroke-width="1.3"/><text x="357.0" y="136" text-anchor="middle" fill="#fff" font-size="13" font-weight="600">Triage</text><text x="357.0" y="154" text-anchor="middle" fill="#9fb0e0" font-size="10.5">confirm incident</text><rect x="436" y="109" width="118" height="60" rx="9" fill="#0f1c58" stroke="#25c4f2" stroke-width="1.3"/><text x="495.0" y="136" text-anchor="middle" fill="#fff" font-size="13" font-weight="600">Investigate</text><text x="495.0" y="154" text-anchor="middle" fill="#9fb0e0" font-size="10.5">scope · root cause</text><rect x="574" y="191" width="118" height="60" rx="9" fill="rgba(62,224,161,.10)" stroke="rgba(62,224,161,.6)" stroke-width="1.3"/><text x="633.0" y="218" text-anchor="middle" fill="#fff" font-size="13" font-weight="600">Approve</text><text x="633.0" y="236" text-anchor="middle" fill="#9fb0e0" font-size="10.5">critical actions</text><rect x="712" y="109" width="118" height="60" rx="9" fill="#0f1c58" stroke="#25c4f2" stroke-width="1.3"/><text x="771.0" y="136" text-anchor="middle" fill="#fff" font-size="13" font-weight="600">Contain</text><text x="771.0" y="154" text-anchor="middle" fill="#9fb0e0" font-size="10.5">isolate · reset</text><rect x="850" y="109" width="118" height="60" rx="9" fill="#0f1c58" stroke="#25c4f2" stroke-width="1.3"/><text x="909.0" y="136" text-anchor="middle" fill="#fff" font-size="13" font-weight="600">Report</text><text x="909.0" y="154" text-anchor="middle" fill="#9fb0e0" font-size="10.5">you + regulator</text><path d="M278 57 L288 57 L288 139 L294 139" fill="none" stroke="#25c4f2" stroke-width="1.6" marker-end="url(#da)"/><path d="M416 139 L426 139 L426 139 L432 139" fill="none" stroke="#25c4f2" stroke-width="1.6" marker-end="url(#da)"/><path d="M554 139 L564 139 L564 221 L570 221" fill="none" stroke="#25c4f2" stroke-width="1.6" marker-end="url(#da)"/><path d="M692 221 L702 221 L702 139 L708 139" fill="none" stroke="#25c4f2" stroke-width="1.6" marker-end="url(#da)"/><path d="M830 139 L840 139 L840 139 L846 139" fill="none" stroke="#25c4f2" stroke-width="1.6" marker-end="url(#da)"/><rect x="436" y="273" width="118" height="60" rx="9" fill="rgba(10,26,107,.55)" stroke="rgba(130,165,255,.45)" stroke-width="1.3"/><text x="495.0" y="300" text-anchor="middle" fill="#fff" font-size="13" font-weight="600">Expert support</text><text x="495.0" y="318" text-anchor="middle" fill="#9fb0e0" font-size="10.5">product · platform</text><path d="M495 169 L495 269" fill="none" stroke="#25c4f2" stroke-width="1.6" stroke-dasharray="6 5" marker-end="url(#da)" marker-start="url(#da)"/></g></svg></div><p class="dgm-cap rv">MDR flow: the platform detects, your partner responds, you approve critical actions.</p>
+  </div>
+</section>
+<!-- ================= HUNTING ================= -->
+<section class="sec black" id="hunting">
+  <div class="wrap">
+    <h2 class="h-sec rv">Threat<span>Hunting</span></h2>
+    <p class="sub rv">Searching for attackers who did not trigger an alert — and closing the gaps they used.</p>
+    <div class="model">
+      <div class="card rv"><div class="n">01</div><h3>Hypothesis hunts</h3><p>Hunts built on current attacker techniques against banks, insurers and payment systems.</p></div>
+      <div class="card rv"><div class="n">02</div><h3>Intel-led sweeps</h3><p>Rapid searches across your data when new indicators or campaigns are published.</p></div>
+      <div class="card rv"><div class="n">03</div><h3>New detections</h3><p>Every confirmed finding becomes a detection rule for you — and for the whole partner network.</p></div>
+      <div class="card rv"><div class="n">04</div><h3>Hunt reports</h3><p>What was searched, what was found and which visibility gaps to close.</p></div>
+    </div>
+  </div>
+</section>
+<!-- ================= IR ================= -->
+<section class="sec glow-bg" id="ir">
+  <div class="wrap">
+    <h2 class="h-sec rv">Incident Readiness<span>&amp; Response</span></h2>
+    <p class="sub rv">When a breach is confirmed or suspected, experts contain it, find the root cause and remove the attacker.</p>
+    <div class="model model3">
+      <div class="card rv"><div class="n">01</div><h3>Retainer</h3><p>A renewable pool of expert hours, used flexibly across readiness, assessments and response — with response times agreed in advance.</p></div>
+      <div class="card rv"><div class="n">02</div><h3>Emergency response</h3><p>No retainer in place? A fixed block of incident response hours, started on demand.</p></div>
+      <div class="card rv"><div class="n">03</div><h3>Digital forensics</h3><p>Forensic analysis, root cause, indicator and malware analysis, and evidence handling suitable for regulators and insurers.</p></div>
+    </div>
+    <div class="card dgm rv" style="transform:none"><svg viewBox="0 0 1000 215" role="img" aria-label="Incident response: activate, contain, investigate, eradicate, recover, report; retainer hours are shared across readiness, assessments and response"><defs><marker id="da" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0L10 5L0 10z" fill="#25c4f2"/></marker><marker id="dg" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0L10 5L0 10z" fill="#7d8bbf"/></marker></defs><g font-family="Inter, sans-serif"><rect x="15" y="40" width="145" height="70" rx="9" fill="#0f1c58" stroke="#25c4f2" stroke-width="1.3"/><text x="87.5" y="72" text-anchor="middle" fill="#fff" font-size="13" font-weight="600">Activate</text><text x="87.5" y="90" text-anchor="middle" fill="#9fb0e0" font-size="10.5">retainer or emergency</text><path d="M160 75 L174 75" fill="none" stroke="#25c4f2" stroke-width="1.6" marker-end="url(#da)"/><rect x="178" y="40" width="145" height="70" rx="9" fill="rgba(27,79,217,.45)" stroke="#25c4f2" stroke-width="1.3"/><text x="250.5" y="72" text-anchor="middle" fill="#fff" font-size="13" font-weight="600">Contain</text><text x="250.5" y="90" text-anchor="middle" fill="#9fb0e0" font-size="10.5">with your approval</text><path d="M323 75 L337 75" fill="none" stroke="#25c4f2" stroke-width="1.6" marker-end="url(#da)"/><rect x="341" y="40" width="145" height="70" rx="9" fill="rgba(27,79,217,.45)" stroke="#25c4f2" stroke-width="1.3"/><text x="413.5" y="72" text-anchor="middle" fill="#fff" font-size="13" font-weight="600">Investigate</text><text x="413.5" y="90" text-anchor="middle" fill="#9fb0e0" font-size="10.5">forensics · root cause</text><path d="M486 75 L500 75" fill="none" stroke="#25c4f2" stroke-width="1.6" marker-end="url(#da)"/><rect x="504" y="40" width="145" height="70" rx="9" fill="rgba(27,79,217,.45)" stroke="#25c4f2" stroke-width="1.3"/><text x="576.5" y="72" text-anchor="middle" fill="#fff" font-size="13" font-weight="600">Eradicate</text><text x="576.5" y="90" text-anchor="middle" fill="#9fb0e0" font-size="10.5">remove attacker</text><path d="M649 75 L663 75" fill="none" stroke="#25c4f2" stroke-width="1.6" marker-end="url(#da)"/><rect x="667" y="40" width="145" height="70" rx="9" fill="rgba(27,79,217,.45)" stroke="#25c4f2" stroke-width="1.3"/><text x="739.5" y="72" text-anchor="middle" fill="#fff" font-size="13" font-weight="600">Recover</text><text x="739.5" y="90" text-anchor="middle" fill="#9fb0e0" font-size="10.5">restore · monitor</text><path d="M812 75 L826 75" fill="none" stroke="#25c4f2" stroke-width="1.6" marker-end="url(#da)"/><rect x="830" y="40" width="145" height="70" rx="9" fill="#0f1c58" stroke="#25c4f2" stroke-width="1.3"/><text x="902.5" y="72" text-anchor="middle" fill="#fff" font-size="13" font-weight="600">Report</text><text x="902.5" y="90" text-anchor="middle" fill="#9fb0e0" font-size="10.5">executive · regulator</text><rect x="15" y="150" width="970" height="50" rx="9" fill="rgba(10,26,107,.55)" stroke="rgba(130,165,255,.45)" stroke-width="1.3"/><text x="500.0" y="180" text-anchor="middle" fill="#fff" font-size="13" font-weight="600">Retainer hours pool — used across readiness, assessments and response · lessons learned become detections for the whole network</text><path d="M912 110 L912 146" fill="none" stroke="#7d8bbf" stroke-width="1.6" marker-end="url(#dg)"/></g></svg></div>
+  </div>
+</section>
+<!-- ================= READINESS ================= -->
+<section class="sec black" id="readiness">
+  <div class="wrap">
+    <h2 class="h-sec rv">Breach<span>Readiness</span></h2>
+    <p class="sub rv">Practice before it happens. Standard or customized to your systems and regulators.</p>
+    <div class="addons">
+      <div class="card addon rv"><div class="top"><div class="ic"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><rect x="3" y="4" width="18" height="12" rx="2"/><path d="M8 20h8M12 16v4"/></svg></div><span class="for">Executives &amp; IT</span></div><h3>Tabletop exercises</h3><p>Realistic scenarios — ransomware, payment fraud, data leak — with decisions and communications.</p></div>
+      <div class="card addon rv"><div class="top"><div class="ic"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><rect x="6" y="2" width="12" height="20" rx="2"/><path d="M10 18h4"/></svg></div><span class="for">Security teams</span></div><h3>Purple teaming</h3><p>Attack techniques run against your controls together with your defenders.</p></div>
+      <div class="card addon rv"><div class="top"><div class="ic"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3c3 3.5 3 14.5 0 18M12 3c-3 3.5-3 14.5 0 18"/></svg></div><span class="for">Organization</span></div><h3>IR plan &amp; playbooks</h3><p>Response plan, roles and playbooks aligned with your regulator's reporting rules.</p></div>
+      <div class="card addon rv"><div class="top"><div class="ic"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M4 7h16M4 12h16M4 17h10"/></svg></div><span class="for">SOC teams</span></div><h3>Simulations &amp; workshops</h3><p>War-room simulations and hands-on workshops for your responders.</p></div>
+    </div>
+  </div>
+</section>
+<!-- ================= PROFESSIONAL ================= -->
+<section class="sec glow-bg" id="professional">
+  <div class="wrap">
+    <h2 class="h-sec rv">Assessments<span>&amp; Advisory</span></h2>
+    <div class="cmp-wrap rv">
+      <table class="cmp sla">
+        <thead><tr><th style="width:22%">Service</th><th>Scope</th><th>Deliverable</th></tr></thead>
+        <tbody>
+          <tr><td>Compromise assessment</td><td class="m">General, post-breach, insider threat, targeted, or before a merger or acquisition</td><td class="m">Evidence of past or ongoing compromise, and what to fix</td></tr>
+          <tr><td>AI scan &amp; fix review</td><td class="m">Proven code flaws in an application, before acceptance or release</td><td class="m">Proven findings, tested fixes, SBOM</td></tr>
+          <tr><td>Penetration testing</td><td class="m">Simulated attacks on network, applications and digital channels</td><td class="m">Detailed report, evidence, debrief</td></tr>
+          <tr><td>Compliance assessment</td><td class="m">Against PCI DSS, ISO/IEC 27001, SWIFT CSP and regional rules</td><td class="m">Gap analysis and remediation plan</td></tr>
+          <tr><td>SOC advisory</td><td class="m">Process, tooling and staffing for an in-house SOC</td><td class="m">Design documents, procedures, hiring plan</td></tr>
+        </tbody>
+      </table>
+    </div>
+  </div>
+</section>
+<!-- ================= SUCCESS ================= -->
+<section class="sec black" id="success">
+  <div class="wrap">
+    <h2 class="h-sec rv">Onboarding<span>&amp; Customer Success</span></h2>
+    <div class="model model3">
+      <div class="card rv"><div class="n">01</div><h3>Guided onboarding</h3><p>A 90-day program: hardware, log sources, detections and tuning until full coverage.</p></div>
+      <div class="card rv"><div class="n">02</div><h3>Technical account management</h3><p>A named technical contact, periodic reporting and advocacy inside Prenes.ai (Enterprise).</p></div>
+      <div class="card rv"><div class="n">03</div><h3>Training</h3><p>Courses for your SOC team and certification for partner engineers. <a href="prenes-partners.html#training" class="more">Courses <span>↗</span></a></p></div>
+    </div>
   </div>
 </section>
 <!-- ================= DELIVERY ================= -->
-<section class="sec black" id="delivery">
+<section class="sec glow-bg" id="delivery">
   <div class="wrap">
     <h2 class="h-sec rv">How Services<span>Are Delivered</span></h2>
     <div class="model model3">
@@ -907,56 +986,24 @@ form.qf{background:#000;border:1px solid #1a2148;border-radius:14px;padding:40px
     </div>
   </div>
 </section>
-<!-- ================= PROFESSIONAL ================= -->
-<section class="sec glow-bg" id="professional">
-  <div class="wrap">
-    <h2 class="h-sec rv">Professional<span>Services</span></h2>
-    <p class="sub rv">Delivered by Prenes.ai or certified partners under Prenes.ai coordination — often the first step with a new customer.</p>
-    <div class="cmp-wrap rv">
-      <table class="cmp sla">
-        <thead><tr><th style="width:22%">Service</th><th>Scope</th><th>Deliverable</th><th style="width:14%">Typical duration</th></tr></thead>
-        <tbody>
-          <tr><td>Vulnerability assessment</td><td class="m">Scan and review infrastructure and applications in agreed scope</td><td class="m">Risk-ranked report with recommendations</td><td class="m">2–4 weeks</td></tr>
-          <tr><td>Penetration testing</td><td class="m">Simulated attacks on network, applications and digital channels</td><td class="m">Detailed report, evidence, debrief</td><td class="m">3–6 weeks</td></tr>
-          <tr><td>Compliance assessment</td><td class="m">Against PCI DSS, ISO/IEC 27001, SWIFT CSP</td><td class="m">Gap analysis and remediation plan</td><td class="m">4–8 weeks</td></tr>
-          <tr><td>SOC advisory</td><td class="m">Process, tooling and staffing for an in-house SOC</td><td class="m">Design documents, procedures, hiring plan</td><td class="m">8–12 weeks</td></tr>
-          <tr><td>Incident simulation</td><td class="m">Exercises for technical teams and executives</td><td class="m">Lessons learned, updated procedures</td><td class="m">1–2 weeks</td></tr>
-        </tbody>
-      </table>
-    </div>
-  </div>
-</section>
-<!-- ================= TRAINING ================= -->
-<section class="sec black" id="training">
-  <div class="wrap">
-    <h2 class="h-sec rv">Training<span>&amp; Certification</span></h2>
-    <div class="model">
-      <div class="card rv"><div class="n">01</div><h3>Customer SOC teams</h3><p>Triage, investigation and reporting on the platform.</p></div>
-      <div class="card rv"><div class="n">02</div><h3>Partner engineers</h3><p>Deployment, tenants, log sources and acceptance.</p></div>
-      <div class="card rv"><div class="n">03</div><h3>Advanced detection</h3><p>Rules, AI models, tuning and threat hunting.</p></div>
-      <div class="card rv"><div class="n">04</div><h3>BFSI compliance</h3><p>Frameworks, reports and audit evidence.</p></div>
-    </div>
-    <p class="cmp-note"><a href="prenes-partners.html#training" class="more">Partner certification program <span>↗</span></a></p>
-  </div>
-</section>
 <section class="cta black" style="border-top:1px solid #0d1230">
   <div class="wrap">
-    <h2 class="rv">The Right Service,<br>From a Partner Near You.</h2>
-    <p class="rv">Find a certified partner in your region, or talk to us about professional services.</p>
-    <div class="ctas rv"><a href="prenes-partners.html#locator" class="btn btn-dark">Find a partner</a><a href="prenes-about.html#contact" class="btn btn-light">Contact us</a></div>
+    <h2 class="rv">Under Attack?<br>Get Expert Help.</h2>
+    <p class="rv">Contact your Prenes.ai partner, or reach us directly for emergency incident response.</p>
+    <div class="ctas rv"><a href="prenes-about.html#contact" class="btn btn-dark">Contact us</a><a href="prenes-partners.html#locator" class="btn btn-light">Find a partner</a></div>
   </div>
 </section>
 <footer>
   <div class="wrap">
     <div class="f-top">
-      <div class="f-col"><h4>Products &amp; Services</h4><ul><li><a href="prenes-products.html">Security Platform</a></li><li><a href="prenes-hardware.html">Hardware</a></li><li><a href="prenes-service-b.html">Managed Detection &amp; Response</a></li><li><a href="prenes-service-a.html">Exposure &amp; Compliance</a></li><li><a href="prenes-services.html#professional">Professional Services</a></li></ul></div>
+      <div class="f-col"><h4>Products &amp; Services</h4><ul><li><a href="prenes-products.html#software">AI SOC SecOps Predict Platform</a></li><li><a href="prenes-ai-scan-fix.html">AI Scan &amp; Fix Code</a></li><li><a href="prenes-hardware.html">Hardware</a></li><li><a href="prenes-service-b.html">Managed Detection &amp; Response</a></li><li><a href="prenes-packages.html">Subscription Tiers</a></li><li><a href="prenes-services.html#ir">Incident Response</a></li></ul></div>
       <div class="f-col"><h4>Company</h4><ul><li><a href="prenes-about.html">About us</a></li><li><a href="prenes-partners.html">Partner Program</a></li><li><a href="prenes-solution-platform.html#trust">Trust &amp; Security</a></li><li><a href="prenes-about.html#careers">Careers</a></li><li><a href="prenes-about.html#contact">Contact</a></li></ul></div>
       <div class="f-col"><h4>Solutions &amp; Resources</h4>
         <ul style="display:grid;grid-template-columns:1fr 1fr;gap:9px 30px">
           <li><a href="prenes-solution-banking.html">Banking</a></li><li><a href="prenes-resources.html">Threat Research</a></li>
           <li><a href="prenes-solution-insurance.html">Insurance</a></li><li><a href="prenes-resources.html?cat=Compliance">Compliance Guides</a></li>
           <li><a href="prenes-solution-securities.html">Capital Markets</a></li><li><a href="prenes-solution-platform.html">Platform</a></li>
-          <li><a href="prenes-solution-fintech.html">Fintech</a></li><li><a href="prenes-hardware.html#datasheets">Datasheets</a></li>
+          <li><a href="prenes-solution-fintech.html">Fintech</a></li><li><a href="prenes-datasheets.html">Datasheets</a></li>
           <li><a href="prenes-solution-lenders.html">Credit Institutions</a></li>
         </ul></div>
     </div>
